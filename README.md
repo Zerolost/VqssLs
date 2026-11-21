@@ -27,6 +27,7 @@
 | `Airport` | 229 | 机场与中转站官网、订阅入口、导航测评站 | `DIRECT` |
 | `LSP` | 210 | 紳士漫畫、喜漫、18漫画、HAnime、JMComic、Pica 六站群 | `PROXY` |
 | `Exhentai` | 23 | E-Hentai / ExHentai 生态：画廊、论坛、Wiki、图片 CDN、上传服、H@H | `PROXY` |
+| `Muse` | 3 | Muse（Meta AI 助手）：muse.ai 主站与 Meta 边缘节点 | `PROXY` |
 | `Simular` | 9 | Simular box 云端桌面与 MCP 端点 | `PROXY` |
 
 <details>
