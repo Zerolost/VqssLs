@@ -1,0 +1,8 @@
+# Muse · 由 rule/convert.py 从 Surge 规则集转换，策略默认 proxy
+# ============ Muse（Meta AI） ============
+# 主站、登录与接口：muse.ai / www / api / auth 都在同一后缀下
+host-suffix, muse.ai, proxy
+# ============ 边缘节点 ============
+# Muse 跑在 Meta 全球边缘网络上，与 Facebook / Instagram 共用，仅作兜底
+ip-cidr, 57.144.64.141/32, proxy, no-resolve
+ip-cidr, 57.145.12.141/32, proxy, no-resolve
