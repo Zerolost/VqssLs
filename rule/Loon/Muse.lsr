@@ -1,0 +1,8 @@
+# ============ Muse（Meta AI） ============
+# 主站、登录与接口：muse.ai / www / api / auth 都在同一后缀下
+DOMAIN-SUFFIX,muse.ai
+
+# ============ 边缘节点 ============
+# Muse 跑在 Meta 全球边缘网络上，与 Facebook / Instagram 共用，仅作兜底
+IP-CIDR,57.144.64.141/32,no-resolve
+IP-CIDR,57.145.12.141/32,no-resolve
