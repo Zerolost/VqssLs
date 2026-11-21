@@ -35,3 +35,14 @@ RULE-SET,https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Surge/VqssL
 ```
 
 顺序建议：广告 → 国内直连 → 应用与流媒体分流 → 漏网之鱼。
+
+## 单站规则集
+
+| 文件 | 规则数 | 用途 |
+| --- | --- | --- |
+| `Muse.list` | 3 | Muse（Meta AI 助手）：muse.ai 与 Meta 边缘节点 |
+| `Simular.list` | 9 | Simular box 云端桌面与 MCP 端点 |
+| `Exhentai.list` | 23 | E-Hentai / ExHentai 生态 |
+| `API.list` | 712 | AI API 中转站 |
+| `Airport.list` | 229 | 机场与中转站 |
+| `LSP.list` | 210 | 六站群 |
