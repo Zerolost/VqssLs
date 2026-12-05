@@ -1,0 +1,25 @@
+# Claude · 由 rule/convert.py 从 Surge 规则集转换，策略默认 proxy
+# NAME: Claude
+# 自维护，补全 Anthropic / Claude 相关域名
+# 规则集本体：Zerolost/VqssLs
+host-suffix, anthropic.com, proxy
+host-suffix, claude.ai, proxy
+host-suffix, claudeusercontent.com, proxy
+host-suffix, claude.com, proxy
+host-suffix, anthropic.cloud, proxy
+host, cdn.usefathom.com, proxy
+host-suffix, usefathom.com, proxy
+host-suffix, sentry.io, proxy
+host-suffix, sentry-cdn.com, proxy
+host-suffix, stripe.com, proxy
+host-suffix, stripe.network, proxy
+host-suffix, hcaptcha.com, proxy
+host-suffix, recaptcha.net, proxy
+host-suffix, gstatic.com, proxy
+host-suffix, googleapis.com, proxy
+host-suffix, googleusercontent.com, proxy
+host-suffix, gvt1.com, proxy
+host-suffix, intercom.io, proxy
+host-suffix, intercomcdn.com, proxy
+host-suffix, cloudflare.com, proxy
+host-suffix, cloudflareinsights.com, proxy

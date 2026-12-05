@@ -1,14 +1,32 @@
-# 易付云 YFYIDC · 由 Surge 规则集转换，策略默认 proxy
+# YFYIDC · 由 rule/convert.py 从 Surge 规则集转换，策略默认 proxy
+# ============ 易付云 YFYIDC ============
+# 站点与全部子域：edgeone / cloud / pay / agent.cloud / dcim.cloud / tz.cloud
+# waf / sslsock / yos / aizz / aics2 / bbs / paotui / rosal / rosbd / rostx / xianyu
 host-suffix, yfyidc.cn, proxy
 host-suffix, yfyidc.com, proxy
+# 同主体：易盾 CDN、支付品牌域
 host-suffix, yiduncdn.com, proxy
 host-suffix, yigge.cn, proxy
 host-suffix, zmy888.com, proxy
+# ============ 登录与支付 ============
+# 极验验证码（登录/注册）+ 支付宝（充值支付）
 host-suffix, geetest.com, proxy
 host-suffix, geevisit.com, proxy
 host-suffix, alipay.com, proxy
+# ============ 面板与回源节点 ============
+# 控制台集群（腾讯云新加坡）
 ip-cidr, 43.174.246.24/32, proxy, no-resolve
 ip-cidr, 43.174.247.24/32, proxy, no-resolve
+# EdgeOne 回源（aizz / cpa）
 ip-cidr, 43.174.227.28/32, proxy, no-resolve
 ip-cidr, 43.174.229.1/32, proxy, no-resolve
+# 代理面板 agent.cloud
 ip-cidr, 140.143.183.116/32, proxy, no-resolve
+# 以下是买了他家 CDN / WAF / 服务器产品才用到的节点，按需取消注释
+# IP-CIDR,101.42.239.142/32,no-resolve     # yfyidc.com / paotui
+# IP-CIDR,111.170.175.222/32,no-resolve    # 易盾 CDN
+# IP-CIDR,111.170.175.230/32,no-resolve    # 易盾 WAF
+# IP-CIDR,103.97.178.246/32,no-resolve     # 易盾香港 cshw
+# IP-CIDR,43.248.185.42/32,no-resolve      # tz.cloud
+# IP-CIDR,43.130.44.114/32,no-resolve      # yifuyun.com
+# edgeone 与 Cloudflare 出口 IP 与其他客户共用，不做整段收录
