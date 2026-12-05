@@ -175,7 +175,7 @@
     {
       "id": "com.zerolost.idj.novel.bilinovel",
       "name": "哔哩轻小说",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "novel",
       "adult": false,
       "description": "哔哩轻小说（bilinovel.com）：日本轻小说中文文库，排行榜、完本与文库分类，站内搜索，详情含封面简介与分卷目录，正文自动拼接分页",
