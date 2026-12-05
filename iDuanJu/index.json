@@ -182,15 +182,6 @@
       "manifest": "music/netease.idjplugin"
     },
     {
-      "id": "com.zerolost.idj.music.apple",
-      "name": "Apple Music 试听",
-      "version": "1.0.0",
-      "type": "music",
-      "adult": false,
-      "description": "Apple Music / iTunes 曲库：搜索、30 秒官方试听与封面，无需登录；完整曲目受 FairPlay DRM 保护，无法在 App 内播放",
-      "manifest": "music/apple.idjplugin"
-    },
-    {
       "id": "com.zerolost.idj.music.audius",
       "name": "Audius",
       "version": "1.0.0",
