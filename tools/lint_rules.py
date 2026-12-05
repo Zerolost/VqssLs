@@ -87,7 +87,7 @@ def lint_file(path, dialect, fix=False, sort=False):
         if kind.lower() in ('domain', 'domain-suffix', 'host', 'host-suffix'):
             if not DOMAIN_RE.match(value.lower()) and not value.startswith('*'):
                 problems.append((idx, '域名格式可疑', raw))
-        if kind.lower() in ('ip-cidr', 'ip6-cidr'):
+        if kind.lower() in ('ip-cidr', 'ip-cidr6', 'ip6-cidr'):
             err = check_ip(value)
             if err:
                 problems.append((idx, err, raw))
@@ -118,13 +118,14 @@ def lint_file(path, dialect, fix=False, sort=False):
             domains[value.lower()] = idx
 
         # 冗余：IP 段被更宽的段覆盖
-        if kind.lower() in ('ip-cidr', 'ip6-cidr'):
+        if kind.lower() in ('ip-cidr', 'ip-cidr6', 'ip6-cidr'):
             try:
                 net = ipaddress.ip_network(value, strict=False)
             except ValueError:
                 net = None
             if net:
-                wider = next((n for n in nets if net != n and net.subnet_of(n)), None)
+                wider = next((n for n in nets
+                              if n.version == net.version and net != n and net.subnet_of(n)), None)
                 if wider:
                     problems.append((idx, f'被 {wider} 覆盖', raw))
                     if fix:
