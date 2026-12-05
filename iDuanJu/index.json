@@ -137,6 +137,15 @@
       "manifest": "comics/mangakatana.idjplugin"
     },
     {
+      "id": "com.zerolost.idj.comic.mangaread",
+      "name": "MangaRead·百合",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": false,
+      "description": "MangaRead（mangaread.org）Shoujo Ai / 百合分类：英文百合漫画，分类与搜索、完整话目录、章节图片直连",
+      "manifest": "comics/mangaread.idjplugin"
+    },
+    {
       "id": "com.iduanju.hp.nhentai",
       "name": "nhentai",
       "version": "1.0.0",
