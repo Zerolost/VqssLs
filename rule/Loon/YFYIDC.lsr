@@ -1,45 +1,34 @@
 # ============ 易付云 YFYIDC ============
-# 主站入口：edgeone 走腾讯 EdgeOne，www/blog 走 Cloudflare
-DOMAIN,edgeone.yfyidc.cn
-DOMAIN,www.yfyidc.cn
-DOMAIN,blog.yfyidc.cn
-DOMAIN,cloud.yfyidc.cn
-DOMAIN,pay.yfyidc.cn
-# 覆盖其余子域：agent.cloud / dcim.cloud / tz.cloud / waf / sslsock / yos / yos.tx /
-# aizz / aics2 / bbs / paotui / rosal / rosbd / rostx / xianyu
+# 站点与全部子域：edgeone / cloud / pay / agent.cloud / dcim.cloud / tz.cloud
+# waf / sslsock / yos / aizz / aics2 / bbs / paotui / rosal / rosbd / rostx / xianyu
 DOMAIN-SUFFIX,yfyidc.cn
-
-# ============ 同主体关联域 ============
-# 同一张证书覆盖（易付云 / 易盾 CDN / 支付）
 DOMAIN-SUFFIX,yfyidc.com
+# 同主体：易盾 CDN、支付品牌域
 DOMAIN-SUFFIX,yiduncdn.com
 DOMAIN-SUFFIX,yigge.cn
 DOMAIN-SUFFIX,zmy888.com
 
-# ============ 登录与支付依赖 ============
-# 极验验证码 + 支付宝开放接口；删掉会导致注册、下单失败
+# ============ 登录与支付 ============
+# 极验验证码（登录/注册）+ 支付宝（充值支付）
 DOMAIN-SUFFIX,geetest.com
 DOMAIN-SUFFIX,geevisit.com
 DOMAIN-SUFFIX,alipay.com
 
-# ============ 自有服务器 ============
-# 面板集群（腾讯云新加坡）
+# ============ 面板与回源节点 ============
+# 控制台集群（腾讯云新加坡）
 IP-CIDR,43.174.246.24/32,no-resolve
 IP-CIDR,43.174.247.24/32,no-resolve
 # EdgeOne 回源（aizz / cpa）
 IP-CIDR,43.174.227.28/32,no-resolve
 IP-CIDR,43.174.229.1/32,no-resolve
-# 国内节点（yfyidc.com / paotui）
-IP-CIDR,101.42.239.142/32,no-resolve
 # 代理面板 agent.cloud
 IP-CIDR,140.143.183.116/32,no-resolve
-# 易盾 CDN / WAF（cs / cssc / xcx / waf）
-IP-CIDR,111.170.175.222/32,no-resolve
-IP-CIDR,111.170.175.230/32,no-resolve
-# 易盾香港节点 cshw
-IP-CIDR,103.97.178.246/32,no-resolve
-# tz.cloud
-IP-CIDR,43.248.185.42/32,no-resolve
-# yifuyun.com（腾讯云新加坡）
-IP-CIDR,43.130.44.114/32,no-resolve
-# 说明：edgeone 与 Cloudflare 出口 IP 与其他客户共用，不做整段收录
+
+# 以下是买了他家 CDN / WAF / 服务器产品才用到的节点，按需取消注释
+# IP-CIDR,101.42.239.142/32,no-resolve     # yfyidc.com / paotui
+# IP-CIDR,111.170.175.222/32,no-resolve    # 易盾 CDN
+# IP-CIDR,111.170.175.230/32,no-resolve    # 易盾 WAF
+# IP-CIDR,103.97.178.246/32,no-resolve     # 易盾香港 cshw
+# IP-CIDR,43.248.185.42/32,no-resolve      # tz.cloud
+# IP-CIDR,43.130.44.114/32,no-resolve      # yifuyun.com
+# edgeone 与 Cloudflare 出口 IP 与其他客户共用，不做整段收录
