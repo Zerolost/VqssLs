@@ -12,13 +12,13 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 
 ## 内容
 
-漫画（13）
+漫画（14）
 
 - 18comic 禁漫 · 绅士漫画 · Manga18fx · E-Hentai · nhentai
 - Danbooru · Gelbooru · yande.re · NudeCosplay · CosplayTele
-- 包子漫画 · Komikindo · 墨恋漫画
+- 包子漫画 · Komikindo · 墨恋漫画 · Dynasty Reader（英文百合漫画）
 
-小说（7）
+小说（8）
 
 - 中文成人文学·长篇：book.xbookcn.net，热门/全部/都市/穿越/言情/黑暗/通俗七类书库，书名检索，章节按页续拉
 - 中文成人文学·短篇：blog.xbookcn.net，精选与三十余个题材分类，站内搜索
@@ -26,7 +26,8 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 - 不可能的世界：女频与男频原创小说，详情含封面、简介与完整目录
 - 哔哩轻小说：日本轻小说中文文库，排行榜/完本/文库分类，站内搜索，正文自动拼接分页
 - 小说狂人：十二万部免费繁体小说，耽美/百合/情色工口/短篇等二十余个分类（站点有 Cloudflare，首次阅读需在 App 内过一次验证）
-- 变身百合小说索引：index.tsyuri.com，八万九千余本变身百合书目，聚合 SF轻小说/番茄/刺猬猫，支持最近更新、字数、综合、入库与完结筛选；只收录书目信息与标签，正文需在原平台阅读
+- 福书网：免费耽美与 GL 百合小说，含现代都市、古代架空、穿越重生、玄幻灵异等分类，站内搜索
+- 成为小说家吧·百合：日本「小説家になろう」百合向免费网络小说，按 ガールズラブ 标签检索，正文按话读取
 
 ## 说明
 

@@ -56,6 +56,15 @@
       "manifest": "comics/danbooru.idjplugin"
     },
     {
+      "id": "com.zerolost.idj.comic.dynasty",
+      "name": "Dynasty Reader",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": false,
+      "description": "Dynasty Reader（dynasty-scans.com）：英文百合漫画与同人志最大站之一，系列目录按页翻，章节图片直连",
+      "manifest": "comics/dynasty.idjplugin"
+    },
+    {
       "id": "com.iduanju.hp.ehentai",
       "name": "E-Hentai",
       "version": "1.0.0",
@@ -137,15 +146,6 @@
       "manifest": "novels/bilinovel.idjplugin"
     },
     {
-      "id": "com.zerolost.idj.novel.tsyuri",
-      "name": "变身百合小说索引",
-      "version": "1.0.0",
-      "type": "novel",
-      "adult": false,
-      "description": "tsyuri 索引（index.tsyuri.com）：八万九千余本变身百合向书目，聚合 SF轻小说、番茄、刺猬猫，支持最近更新/字数/综合/入库与完结筛选及站内搜索；只收录书目信息与标签，正文需在原平台阅读",
-      "manifest": "novels/tsyuri.idjplugin"
-    },
-    {
       "id": "com.zerolost.idj.novel.bkneng",
       "name": "不可能的世界",
       "version": "1.0.0",
@@ -153,6 +153,24 @@
       "adult": false,
       "description": "不可能的世界（wenxue.bkneng.com）：女频与男频原创小说，详情页含封面、简介与完整目录，正文按章读取",
       "manifest": "novels/bkneng.idjplugin"
+    },
+    {
+      "id": "com.zerolost.idj.novel.syosetu",
+      "name": "成为小说家吧·百合",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": false,
+      "description": "小説家になろう（syosetu.com）百合向免费网络小说：按ガールズラブ标签检索，人気/新着/完結分类，详情含简介与全话目录，正文按话读取",
+      "manifest": "novels/syosetu.idjplugin"
+    },
+    {
+      "id": "com.zerolost.idj.novel.fushu",
+      "name": "福书网",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": true,
+      "description": "福书网（fushutxt.cc）：免费耽美与 GL 百合小说，含现代都市、古代架空、穿越重生、玄幻灵异等分类，正文按页连载，站内搜索",
+      "manifest": "novels/fushu.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.czbooks",
