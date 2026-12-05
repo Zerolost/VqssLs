@@ -12,12 +12,12 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 
 ## 内容
 
-漫画（16）
+漫画（15）
 
 - 18comic 禁漫 · 绅士漫画 · Manga18fx · E-Hentai · nhentai
 - Danbooru · Gelbooru · yande.re · NudeCosplay · CosplayTele
 - 包子漫画 · Komikindo · 墨恋漫画
-- 百合会漫画（中文百合漫画）、Dynasty Reader（英文百合漫画）、MangaDex（多语种，含中文/日文百合条目；站点有 Cloudflare，首次使用需在 App 内过验证）
+- 百合会漫画（中文百合漫画）、Dynasty Reader（英文百合漫画）
 
 小说（10）
 

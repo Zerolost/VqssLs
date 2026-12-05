@@ -110,15 +110,6 @@
       "manifest": "comics/manga18fx.idjplugin"
     },
     {
-      "id": "com.iduanju.comic.mangadex",
-      "name": "MangaDex",
-      "version": "1.0.1",
-      "type": "comic",
-      "adult": false,
-      "description": "MangaDex 官方公开 API · 仅全年龄/轻度分级 · 中文与英文章节",
-      "manifest": "comics/mangadex.idjplugin"
-    },
-    {
       "id": "com.iduanju.hp.nhentai",
       "name": "nhentai",
       "version": "1.0.0",
