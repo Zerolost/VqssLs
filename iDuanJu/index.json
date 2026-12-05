@@ -11,6 +11,15 @@
       "manifest": "comics/jm18comic.idjplugin"
     },
     {
+      "id": "com.zerolost.idj.comic.yamibo",
+      "name": "百合会漫画",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": false,
+      "description": "百合会（m.yamibo.com）漫画区：中文百合漫画与同人，列表按页续拉，详情含话目录，图片从站内签名接口取回",
+      "manifest": "comics/yamibo.idjplugin"
+    },
+    {
       "id": "com.iduanju.comic.baozimh",
       "name": "包子漫画",
       "version": "1.0.1",
@@ -54,6 +63,15 @@
       "adult": true,
       "description": "二次元图片图集，保留站内安全、擦边与 R18 分级 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
       "manifest": "comics/danbooru.idjplugin"
+    },
+    {
+      "id": "com.zerolost.idj.comic.dynasty",
+      "name": "Dynasty Reader",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": false,
+      "description": "Dynasty Reader（dynasty-scans.com）：英文百合漫画与同人志最大站之一，系列目录按页翻，章节图片直连",
+      "manifest": "comics/dynasty.idjplugin"
     },
     {
       "id": "com.iduanju.hp.ehentai",
