@@ -297,6 +297,15 @@
       "adult": false,
       "description": "カクヨム（kakuyomu.jp）百合标签免费 Web 小说：标签页按人气浏览，详情含完整话目录与简介，正文按话读取，日文原文",
       "manifest": "novels/kakuyomu.idjplugin"
+    },
+    {
+      "id": "com.zerolost.idj.video.yhdm",
+      "name": "樱花动漫",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "樱花动漫（yhdm.one）：中文动漫在线观看，多线路 HLS 取流，支持搜索、追番详情与分集播放",
+      "manifest": "videos/yhdm.idjplugin"
     }
   ]
 }
