@@ -1,0 +1,8 @@
+#!name=自维护 · Claude 分流
+#!desc=把 Anthropic / Claude 相关域名统一交给 Claude 策略组，优先于 OpenAI 类规则
+#!author=枫
+#!homepage=https://github.com/Zerolost/VqssLs
+#!category=自维护
+
+[Rule]
+RULE-SET,https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Surge/Claude.list,Claude
