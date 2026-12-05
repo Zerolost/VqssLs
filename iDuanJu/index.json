@@ -94,7 +94,7 @@
     {
       "id": "com.idj.bundled.komikindo",
       "name": "Komikindo",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "comic",
       "adult": true,
       "description": "Komikindo（印尼语）成人漫画 / 同人 / 韩漫。图片需要 Referer，插件已处理。",

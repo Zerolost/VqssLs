@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 
 - 18comic 禁漫 · 绅士漫画 · Manga18fx · E-Hentai · nhentai
 - Danbooru · Gelbooru · yande.re · NudeCosplay · CosplayTele
-- 包子漫画 · Komikindo · 墨恋漫画
+- 包子漫画 · Komikindo（含百合 Yuri 分类） · 墨恋漫画
 - 百合会漫画（中文百合漫画）、Dynasty Reader（英文百合漫画）
 
 小说（10）
