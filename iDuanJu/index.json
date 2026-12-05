@@ -155,6 +155,15 @@
       "manifest": "comics/yandere.idjplugin"
     },
     {
+      "id": "com.zerolost.idj.music.kuwo",
+      "name": "酷我音乐",
+      "version": "1.0.0",
+      "type": "music",
+      "adult": false,
+      "description": "酷我音乐（kuwo.cn）：站内搜索、免费曲目直链播放与逐行歌词，无需登录",
+      "manifest": "music/kuwo.idjplugin"
+    },
+    {
       "id": "com.iduanju.music.catalog",
       "name": "全平台音乐目录（洛雪伴侣）",
       "version": "1.0.1",
