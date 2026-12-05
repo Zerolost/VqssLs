@@ -20,6 +20,15 @@
       "manifest": "comics/baozimh.idjplugin"
     },
     {
+      "id": "com.zerolost.idj.comic.moelian",
+      "name": "墨恋漫画",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": false,
+      "description": "墨恋（moelian.longlian.online）：百合向漫画与同人志，列表按页翻，详情含完整话目录，图片直连对象存储",
+      "manifest": "comics/moelian.idjplugin"
+    },
+    {
       "id": "com.iduanju.hp.wnacg",
       "name": "绅士漫画",
       "version": "1.0.0",
@@ -108,6 +117,42 @@
       "adult": true,
       "description": "成人插画图库，支持评分排序、搜索与原图 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
       "manifest": "comics/yandere.idjplugin"
+    },
+    {
+      "id": "com.zerolost.idj.novel.52shuku",
+      "name": "52书库",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": false,
+      "description": "52书库（52shuku.net）：耽美、GL百合、言情与男频小说，分类书单按页翻，书籍正文按页连载，站内书名搜索",
+      "manifest": "novels/52shuku.idjplugin"
+    },
+    {
+      "id": "com.zerolost.idj.novel.bilinovel",
+      "name": "哔哩轻小说",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": false,
+      "description": "哔哩轻小说（bilinovel.com）：日本轻小说中文文库，排行榜、完本与文库分类，站内搜索，详情含封面简介与分卷目录，正文自动拼接分页",
+      "manifest": "novels/bilinovel.idjplugin"
+    },
+    {
+      "id": "com.zerolost.idj.novel.bkneng",
+      "name": "不可能的世界",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": false,
+      "description": "不可能的世界（wenxue.bkneng.com）：女频与男频原创小说，详情页含封面、简介与完整目录，正文按章读取",
+      "manifest": "novels/bkneng.idjplugin"
+    },
+    {
+      "id": "com.zerolost.idj.novel.czbooks",
+      "name": "小说狂人",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": false,
+      "description": "小说狂人（czbooks.net）：十二万部免费繁体小说，含耽美、百合、情色工口与短篇分类，分类按页翻，详情含完整目录，正文按行解析",
+      "manifest": "novels/czbooks.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.xbookcn.short",
