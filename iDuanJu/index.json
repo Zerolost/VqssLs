@@ -56,15 +56,6 @@
       "manifest": "comics/danbooru.idjplugin"
     },
     {
-      "id": "com.zerolost.idj.comic.dynasty",
-      "name": "Dynasty Reader",
-      "version": "1.0.0",
-      "type": "comic",
-      "adult": false,
-      "description": "Dynasty Reader（dynasty-scans.com）：英文百合漫画与同人志最大站之一，系列目录按页翻，章节图片直连",
-      "manifest": "comics/dynasty.idjplugin"
-    },
-    {
       "id": "com.iduanju.hp.ehentai",
       "name": "E-Hentai",
       "version": "1.0.0",
@@ -207,6 +198,15 @@
       "adult": true,
       "description": "中文成人文学网长篇频道（book.xbookcn.net）：热门/全部/都市/穿越/言情/黑暗/通俗七类书库，按书名检索，章节分页续拉，正文按段落解析",
       "manifest": "novels/xbookcn-long.idjplugin"
+    },
+    {
+      "id": "com.zerolost.idj.novel.kakuyomu",
+      "name": "カクヨム·百合",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": false,
+      "description": "カクヨム（kakuyomu.jp）百合标签免费 Web 小说：标签页按人气浏览，详情含完整话目录与简介，正文按话读取，日文原文",
+      "manifest": "novels/kakuyomu.idjplugin"
     }
   ]
 }
