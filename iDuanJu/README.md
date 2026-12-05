@@ -18,7 +18,7 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 - Danbooru · Gelbooru · yande.re · NudeCosplay · CosplayTele
 - 包子漫画 · Komikindo · 墨恋漫画 · Dynasty Reader（英文百合漫画）
 
-小说（8）
+小说（9）
 
 - 中文成人文学·长篇：book.xbookcn.net，热门/全部/都市/穿越/言情/黑暗/通俗七类书库，书名检索，章节按页续拉
 - 中文成人文学·短篇：blog.xbookcn.net，精选与三十余个题材分类，站内搜索
@@ -28,6 +28,7 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 - 小说狂人：十二万部免费繁体小说，耽美/百合/情色工口/短篇等二十余个分类（站点有 Cloudflare，首次阅读需在 App 内过一次验证）
 - 福书网：免费耽美与 GL 百合小说，含现代都市、古代架空、穿越重生、玄幻灵异等分类，站内搜索
 - 成为小说家吧·百合：日本「小説家になろう」百合向免费网络小说，按 ガールズラブ 标签检索，正文按话读取
+- 百合会小说：中文百合原创/同人，原创小说与二次元、三次元同人三分类，章节无需登录可读
 
 ## 说明
 
