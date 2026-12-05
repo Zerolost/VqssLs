@@ -1,0 +1,31 @@
+# ============ 易付云 YFYIDC ============
+# 主站：EdgeOne CDN 加速入口
+DOMAIN,edgeone.yfyidc.cn
+DOMAIN,www.yfyidc.cn
+DOMAIN,cloud.yfyidc.cn
+DOMAIN,pay.yfyidc.cn
+DOMAIN,blog.yfyidc.cn
+DOMAIN-SUFFIX,yfyidc.cn
+
+# ============ 同主体关联域 ============
+# 同一张证书覆盖的域名（易付云 / 易盾 CDN / 支付）
+DOMAIN-SUFFIX,yfyidc.com
+DOMAIN-SUFFIX,yiduncdn.com
+DOMAIN-SUFFIX,yigge.cn
+DOMAIN-SUFFIX,zmy888.com
+
+# ============ 登录与支付依赖 ============
+# 极验验证码与支付宝开放接口，去掉会导致注册/下单失败
+DOMAIN-SUFFIX,geetest.com
+DOMAIN-SUFFIX,geevisit.com
+DOMAIN-SUFFIX,alipay.com
+
+# ============ 自有服务器 ============
+# 面板集群（腾讯云新加坡）
+IP-CIDR,43.174.246.24/32,no-resolve
+IP-CIDR,43.174.247.24/32,no-resolve
+# 官网与备用节点
+IP-CIDR,101.42.239.142/32,no-resolve
+IP-CIDR,43.130.44.114/32,no-resolve
+IP-CIDR,208.98.43.95/32,no-resolve
+# 说明：edgeone.yfyidc.cn 走腾讯 EdgeOne，出口 IP 会漂移且与其他客户共用，不做 IP 收录
