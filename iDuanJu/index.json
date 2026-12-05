@@ -1,0 +1,131 @@
+{
+  "name": "Zerolost · i短剧 漫画与小说源",
+  "plugins": [
+    {
+      "id": "com.idj.bundled.jm18comic",
+      "name": "18comic 禁漫",
+      "version": "1.0.1",
+      "type": "comic",
+      "adult": true,
+      "description": "18comic（禁漫天堂）中文成人漫画。自动轮换镜像（发布页 jmcomicgo.org），Cloudflare 在本插件独立的隐藏网页里验证，图片分段由 App 原生还原。",
+      "manifest": "comics/jm18comic.idjplugin"
+    },
+    {
+      "id": "com.iduanju.comic.baozimh",
+      "name": "包子漫画",
+      "version": "1.0.1",
+      "type": "comic",
+      "adult": false,
+      "description": "国漫 / 日漫 / 韩漫中文漫画源（多镜像自动回退）",
+      "manifest": "comics/baozimh.idjplugin"
+    },
+    {
+      "id": "com.iduanju.hp.wnacg",
+      "name": "绅士漫画",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": true,
+      "description": "汉化漫画与图集，支持多话合集和自动切换线路 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "manifest": "comics/wnacg.idjplugin"
+    },
+    {
+      "id": "com.iduanju.hp.cosplaytele",
+      "name": "CosplayTele",
+      "version": "1.0.1",
+      "type": "comic",
+      "adult": true,
+      "description": "CosplayTele（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "manifest": "comics/cosplaytele.idjplugin"
+    },
+    {
+      "id": "com.iduanju.hp.danbooru",
+      "name": "Danbooru",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": true,
+      "description": "二次元图片图集，保留站内安全、擦边与 R18 分级 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "manifest": "comics/danbooru.idjplugin"
+    },
+    {
+      "id": "com.iduanju.hp.ehentai",
+      "name": "E-Hentai",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": true,
+      "description": "历史最悠久的画廊站，标签体系完善；登录后可切换里站 ExHentai ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "manifest": "comics/ehentai.idjplugin"
+    },
+    {
+      "id": "com.iduanju.hp.gelbooru",
+      "name": "Gelbooru",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": true,
+      "description": "成人美图画廊，支持评分排序、搜索与原图 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "manifest": "comics/gelbooru.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.komikindo",
+      "name": "Komikindo",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": true,
+      "description": "Komikindo（印尼语）成人漫画 / 同人 / 韩漫。图片需要 Referer，插件已处理。",
+      "manifest": "comics/komikindo.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.manga18fx",
+      "name": "Manga18fx",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": true,
+      "description": "Manga18fx 英文成人韩漫（Manhwa）。不需要登录。",
+      "manifest": "comics/manga18fx.idjplugin"
+    },
+    {
+      "id": "com.iduanju.hp.nhentai",
+      "name": "nhentai",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": true,
+      "description": "海量同人志，官方 API，支持标签语法与语言过滤 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "manifest": "comics/nhentai.idjplugin"
+    },
+    {
+      "id": "com.iduanju.hp.nudecosplay",
+      "name": "NudeCosplay",
+      "version": "1.0.1",
+      "type": "comic",
+      "adult": true,
+      "description": "NudeCosplay（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "manifest": "comics/nudecosplay.idjplugin"
+    },
+    {
+      "id": "com.iduanju.hp.yandere",
+      "name": "yande.re",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": true,
+      "description": "成人插画图库，支持评分排序、搜索与原图 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "manifest": "comics/yandere.idjplugin"
+    },
+    {
+      "id": "com.zerolost.idj.novel.xbookcn.short",
+      "name": "中文成人文学·短篇",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": true,
+      "description": "中文成人文学网短篇频道（blog.xbookcn.net）：精选作品与三十余个题材分类，一万六千余篇短篇情色小说，支持站内搜索与分页续拉",
+      "manifest": "novels/xbookcn-short.idjplugin"
+    },
+    {
+      "id": "com.zerolost.idj.novel.xbookcn",
+      "name": "中文成人文学·长篇",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": true,
+      "description": "中文成人文学网长篇频道（book.xbookcn.net）：热门/全部/都市/穿越/言情/黑暗/通俗七类书库，按书名检索，章节分页续拉，正文按段落解析",
+      "manifest": "novels/xbookcn-long.idjplugin"
+    }
+  ]
+}
