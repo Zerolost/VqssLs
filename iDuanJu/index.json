@@ -254,6 +254,15 @@
       "manifest": "novels/fushu.idjplugin"
     },
     {
+      "id": "com.zerolost.idj.novel.quanben",
+      "name": "全本小说网",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": false,
+      "description": "全本小说网（quanben.io）：中文全本小说在线阅读，分类（玄幻/都市/言情/耽美等）按页翻，站内搜索，完整目录与正文，UTF-8 服务端渲染",
+      "manifest": "novels/quanben.idjplugin"
+    },
+    {
       "id": "com.zerolost.idj.novel.czbooks",
       "name": "小说狂人",
       "version": "1.0.0",
