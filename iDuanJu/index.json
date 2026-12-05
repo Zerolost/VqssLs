@@ -209,15 +209,6 @@
       "manifest": "novels/fushu.idjplugin"
     },
     {
-      "id": "com.zerolost.idj.novel.jjwxc",
-      "name": "晋江文学城",
-      "version": "1.0.0",
-      "type": "novel",
-      "adult": false,
-      "description": "晋江文学城（jjwxc.net）公开接口源：免费书城频道、站内搜索、作品详情与完整目录，免费章节可直接阅读；VIP 章节需在晋江 App 购买，插件不绕过付费",
-      "manifest": "novels/jjwxc.idjplugin"
-    },
-    {
       "id": "com.zerolost.idj.novel.czbooks",
       "name": "小说狂人",
       "version": "1.0.0",
