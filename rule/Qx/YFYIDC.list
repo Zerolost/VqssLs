@@ -1,9 +1,4 @@
 # 易付云 YFYIDC · 由 Surge 规则集转换，策略默认 proxy
-host, edgeone.yfyidc.cn, proxy
-host, www.yfyidc.cn, proxy
-host, blog.yfyidc.cn, proxy
-host, cloud.yfyidc.cn, proxy
-host, pay.yfyidc.cn, proxy
 host-suffix, yfyidc.cn, proxy
 host-suffix, yfyidc.com, proxy
 host-suffix, yiduncdn.com, proxy
@@ -16,10 +11,4 @@ ip-cidr, 43.174.246.24/32, proxy, no-resolve
 ip-cidr, 43.174.247.24/32, proxy, no-resolve
 ip-cidr, 43.174.227.28/32, proxy, no-resolve
 ip-cidr, 43.174.229.1/32, proxy, no-resolve
-ip-cidr, 101.42.239.142/32, proxy, no-resolve
 ip-cidr, 140.143.183.116/32, proxy, no-resolve
-ip-cidr, 111.170.175.222/32, proxy, no-resolve
-ip-cidr, 111.170.175.230/32, proxy, no-resolve
-ip-cidr, 103.97.178.246/32, proxy, no-resolve
-ip-cidr, 43.248.185.42/32, proxy, no-resolve
-ip-cidr, 43.130.44.114/32, proxy, no-resolve
