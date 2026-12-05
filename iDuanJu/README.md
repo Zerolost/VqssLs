@@ -18,7 +18,7 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 - Danbooru · Gelbooru · yande.re · NudeCosplay · CosplayTele
 - 包子漫画 · Komikindo · 墨恋漫画
 
-小说（6）
+小说（7）
 
 - 中文成人文学·长篇：book.xbookcn.net，热门/全部/都市/穿越/言情/黑暗/通俗七类书库，书名检索，章节按页续拉
 - 中文成人文学·短篇：blog.xbookcn.net，精选与三十余个题材分类，站内搜索
@@ -26,6 +26,7 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 - 不可能的世界：女频与男频原创小说，详情含封面、简介与完整目录
 - 哔哩轻小说：日本轻小说中文文库，排行榜/完本/文库分类，站内搜索，正文自动拼接分页
 - 小说狂人：十二万部免费繁体小说，耽美/百合/情色工口/短篇等二十余个分类（站点有 Cloudflare，首次阅读需在 App 内过一次验证）
+- 变身百合小说索引：index.tsyuri.com，八万九千余本变身百合书目，聚合 SF轻小说/番茄/刺猬猫，支持最近更新、字数、综合、入库与完结筛选；只收录书目信息与标签，正文需在原平台阅读
 
 ## 说明
 

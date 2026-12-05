@@ -137,6 +137,15 @@
       "manifest": "novels/bilinovel.idjplugin"
     },
     {
+      "id": "com.zerolost.idj.novel.tsyuri",
+      "name": "变身百合小说索引",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": false,
+      "description": "tsyuri 索引（index.tsyuri.com）：八万九千余本变身百合向书目，聚合 SF轻小说、番茄、刺猬猫，支持最近更新/字数/综合/入库与完结筛选及站内搜索；只收录书目信息与标签，正文需在原平台阅读",
+      "manifest": "novels/tsyuri.idjplugin"
+    },
+    {
       "id": "com.zerolost.idj.novel.bkneng",
       "name": "不可能的世界",
       "version": "1.0.0",
