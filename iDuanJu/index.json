@@ -110,6 +110,15 @@
       "manifest": "comics/manga18fx.idjplugin"
     },
     {
+      "id": "com.zerolost.idj.comic.mangakatana",
+      "name": "MangaKatana·百合",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": false,
+      "description": "MangaKatana 百合（Yuri）分类：英文百合漫画，分类按页翻，详情含全话目录，章节图片直连",
+      "manifest": "comics/mangakatana.idjplugin"
+    },
+    {
       "id": "com.iduanju.hp.nhentai",
       "name": "nhentai",
       "version": "1.0.0",
