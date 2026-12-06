@@ -346,6 +346,41 @@
       "name": "电影天堂采集（含动漫）",
       "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/",
       "adult": false
+    },
+    {
+      "name": "红牛资源（含动漫）",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "魔都资源（含动漫）",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "暴风资源（含动漫）",
+      "api": "https://bfzyapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "天涯资源（含动漫）",
+      "api": "https://tyyszy.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "极速资源（含动漫）",
+      "api": "https://jszyapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "闪电资源（含动漫）",
+      "api": "https://sdzyapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "茅台资源（含动漫）",
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/",
+      "adult": false
     }
   ]
 }
