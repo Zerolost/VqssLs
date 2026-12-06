@@ -1,0 +1,29 @@
+# ============ Hiyo（Codex API 站） ============
+# free 公益站 / codex 订阅站 / api 接口，全在 hiyo.top 下
+DOMAIN-SUFFIX,hiyo.top
+
+# ============ 后端 ============
+# 站点引用的后端接口
+DOMAIN,codexfree.xiaotuxp.com
+
+# ============ 支付 ============
+# Airwallex 收单 + Stripe（CSP 里放行的就这两家）
+DOMAIN-SUFFIX,airwallex.com
+DOMAIN-SUFFIX,stripe.com
+
+# ============ 登录与验证 ============
+# Cloudflare Turnstile 人机验证
+DOMAIN,challenges.cloudflare.com
+# Linux.do 快捷登录
+DOMAIN-SUFFIX,linux.do
+# GitHub 登录（若已有 GitHub 规则集可删）
+# DOMAIN-SUFFIX,github.com
+# Google 字体（不影响功能，可按需删）
+# DOMAIN-SUFFIX,fonts.googleapis.com
+# DOMAIN-SUFFIX,fonts.gstatic.com
+
+# ============ 后端节点 ============
+# 腾讯云新加坡（codexfree.xiaotuxp.com）
+IP-CIDR,43.174.246.42/32,no-resolve
+IP-CIDR,43.174.247.42/32,no-resolve
+# 说明：hiyo.top 全站在 Cloudflare，出口 IP 与其他站点共用，不做整段收录
