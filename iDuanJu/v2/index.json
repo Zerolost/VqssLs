@@ -83,6 +83,15 @@
       "manifest": "videos/hanime1.idjplugin"
     },
     {
+      "id": "com.zerolost.idj.video.hdm18",
+      "name": "hdm18（R18 里番·中字）",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": true,
+      "description": "hdm18.com：中文界面 R18 里番/3D 动漫，里番·泡面番·2D/3DCG 分类、排行榜与站内搜索，播放走官方 JSON 接口，标题自带中字标记",
+      "manifest": "videos/hdm18.idjplugin"
+    },
+    {
       "id": "com.idj.bundled.komikindo",
       "name": "Komikindo",
       "version": "1.0.2",
