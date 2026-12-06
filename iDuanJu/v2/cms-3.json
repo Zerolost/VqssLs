@@ -3,6 +3,11 @@
   "plugins": [],
   "cms": [
     {
+      "name": "百花资源（含动漫）",
+      "api": "https://bhziyuan.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
       "name": "精品资源（含动漫）",
       "api": "https://www.jingpinx.com/api.php/provide/vod/",
       "adult": false
@@ -38,6 +43,11 @@
       "adult": false
     },
     {
+      "name": "量子·蓝光线路（含动漫）",
+      "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/",
+      "adult": false
+    },
+    {
       "name": "量子资源（含动漫）",
       "api": "https://cj.lziapi.com/api.php/provide/vod/",
       "adult": false
@@ -55,6 +65,11 @@
     {
       "name": "雨兔资源（含动漫）",
       "api": "https://apiyutu.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "非凡·M3U8线路（含动漫）",
+      "api": "https://cj.ffzyapi.com/api.php/provide/vod/from/ffm3u8/",
       "adult": false
     },
     {
