@@ -40,6 +40,7 @@ RULE-SET,https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Surge/VqssL
 
 | 文件 | 规则数 | 用途 |
 | --- | --- | --- |
+| `Hiyo.list` | 8 | Hiyo：Codex API 站（公益站/订阅站/接口）+ 支付与登录依赖 |
 | `YFYIDC.list` | 13 | 易付云：yfyidc.cn 全家桶 + 登录支付依赖 + 自有 IP |
 | `Muse.list` | 3 | Muse（Meta AI 助手）：muse.ai 与 Meta 边缘节点 |
 | `Simular.list` | 9 | Simular box 云端桌面与 MCP 端点 |
