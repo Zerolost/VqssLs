@@ -1,0 +1,14 @@
+{
+  "name": "源8 Gelbooru",
+  "plugins": [
+    {
+      "id": "com.iduanju.hp.gelbooru",
+      "name": "Gelbooru",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": true,
+      "description": "成人美图画廊，支持评分排序、搜索与原图 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "manifest": "comics/gelbooru.idjplugin"
+    }
+  ]
+}

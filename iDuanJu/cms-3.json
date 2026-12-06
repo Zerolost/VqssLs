@@ -3,6 +3,11 @@
   "plugins": [],
   "cms": [
     {
+      "name": "红红资源（含动漫）",
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
       "name": "茅台资源（含动漫）",
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod/",
       "adult": false
@@ -30,6 +35,11 @@
     {
       "name": "雨兔资源（含动漫）",
       "api": "https://apiyutu.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "非凡备用（含动漫）",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
       "adult": false
     },
     {

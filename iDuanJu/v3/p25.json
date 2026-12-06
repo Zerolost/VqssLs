@@ -1,0 +1,14 @@
+{
+  "name": "源25 包子漫画",
+  "plugins": [
+    {
+      "id": "com.iduanju.comic.baozimh",
+      "name": "包子漫画",
+      "version": "1.0.1",
+      "type": "comic",
+      "adult": false,
+      "description": "国漫 / 日漫 / 韩漫中文漫画源（多镜像自动回退）",
+      "manifest": "comics/baozimh.idjplugin"
+    }
+  ]
+}

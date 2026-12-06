@@ -1,0 +1,14 @@
+{
+  "name": "源16 QQ 音乐",
+  "plugins": [
+    {
+      "id": "com.iduanju.music.qq",
+      "name": "QQ 音乐",
+      "version": "1.0.1",
+      "type": "music",
+      "adult": false,
+      "description": "QQ 音乐外部插件：搜歌、官方榜单、推荐歌单、歌词翻译、网页登录与音频解析",
+      "manifest": "music/qq.idjplugin"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "源6 Dynasty Reader",
+  "plugins": [
+    {
+      "id": "com.zerolost.idj.comic.dynasty",
+      "name": "Dynasty Reader",
+      "version": "1.0.1",
+      "type": "comic",
+      "adult": false,
+      "description": "Dynasty Reader（dynasty-scans.com）：英文百合漫画与同人志最大站之一，系列目录按页翻，章节图片直连",
+      "manifest": "comics/dynasty.idjplugin"
+    }
+  ]
+}

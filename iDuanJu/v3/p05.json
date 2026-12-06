@@ -1,0 +1,14 @@
+{
+  "name": "源5 Danbooru",
+  "plugins": [
+    {
+      "id": "com.iduanju.hp.danbooru",
+      "name": "Danbooru",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": true,
+      "description": "二次元图片图集，保留站内安全、擦边与 R18 分级 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "manifest": "comics/danbooru.idjplugin"
+    }
+  ]
+}

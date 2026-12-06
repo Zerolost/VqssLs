@@ -1,0 +1,14 @@
+{
+  "name": "源3 Audius",
+  "plugins": [
+    {
+      "id": "com.zerolost.idj.music.audius",
+      "name": "Audius",
+      "version": "1.0.0",
+      "type": "music",
+      "adult": false,
+      "description": "Audius 去中心化音乐平台：曲库搜索、热门榜单与直接流播放，无需登录",
+      "manifest": "music/audius.idjplugin"
+    }
+  ]
+}

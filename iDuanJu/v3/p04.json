@@ -1,0 +1,14 @@
+{
+  "name": "源4 CosplayTele",
+  "plugins": [
+    {
+      "id": "com.iduanju.hp.cosplaytele",
+      "name": "CosplayTele",
+      "version": "1.0.1",
+      "type": "comic",
+      "adult": true,
+      "description": "CosplayTele（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "manifest": "comics/cosplaytele.idjplugin"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "源30 百合会小说",
+  "plugins": [
+    {
+      "id": "com.zerolost.idj.novel.yamibo",
+      "name": "百合会小说",
+      "version": "1.0.1",
+      "type": "novel",
+      "adult": false,
+      "description": "百合会（m.yamibo.com）小说区：中文百合原创、二次元与三次元同人，更新/排行/分类浏览，章节无需登录即可阅读",
+      "manifest": "novels/yamibo.idjplugin"
+    }
+  ]
+}

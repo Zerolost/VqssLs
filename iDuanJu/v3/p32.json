@@ -1,0 +1,14 @@
+{
+  "name": "源32 福书网",
+  "plugins": [
+    {
+      "id": "com.zerolost.idj.novel.fushu",
+      "name": "福书网",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": true,
+      "description": "福书网（fushutxt.cc）：免费耽美与 GL 百合小说，含现代都市、古代架空、穿越重生、玄幻灵异等分类，正文按页连载，站内搜索",
+      "manifest": "novels/fushu.idjplugin"
+    }
+  ]
+}

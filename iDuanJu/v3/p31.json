@@ -1,0 +1,14 @@
+{
+  "name": "源31 百合会漫画",
+  "plugins": [
+    {
+      "id": "com.zerolost.idj.comic.yamibo",
+      "name": "百合会漫画",
+      "version": "1.0.2",
+      "type": "comic",
+      "adult": false,
+      "description": "百合会（m.yamibo.com）漫画区：中文百合漫画与同人，列表按页续拉，详情含话目录，图片从站内签名接口取回",
+      "manifest": "comics/yamibo.idjplugin"
+    }
+  ]
+}

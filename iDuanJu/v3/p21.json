@@ -1,0 +1,14 @@
+{
+  "name": "源21 中文成人文学·长篇",
+  "plugins": [
+    {
+      "id": "com.zerolost.idj.novel.xbookcn",
+      "name": "中文成人文学·长篇",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": true,
+      "description": "中文成人文学网长篇频道（book.xbookcn.net）：热门/全部/都市/穿越/言情/黑暗/通俗七类书库，按书名检索，章节分页续拉，正文按段落解析",
+      "manifest": "novels/xbookcn-long.idjplugin"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "源7 E-Hentai",
+  "plugins": [
+    {
+      "id": "com.iduanju.hp.ehentai",
+      "name": "E-Hentai",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": true,
+      "description": "历史最悠久的画廊站，标签体系完善；登录后可切换里站 ExHentai ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "manifest": "comics/ehentai.idjplugin"
+    }
+  ]
+}

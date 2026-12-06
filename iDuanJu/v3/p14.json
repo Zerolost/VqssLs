@@ -1,0 +1,14 @@
+{
+  "name": "源14 nhentai",
+  "plugins": [
+    {
+      "id": "com.iduanju.hp.nhentai",
+      "name": "nhentai",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": true,
+      "description": "海量同人志，官方 API，支持标签语法与语言过滤 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "manifest": "comics/nhentai.idjplugin"
+    }
+  ]
+}

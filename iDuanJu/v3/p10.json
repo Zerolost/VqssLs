@@ -1,0 +1,14 @@
+{
+  "name": "源10 Manga18fx",
+  "plugins": [
+    {
+      "id": "com.idj.bundled.manga18fx",
+      "name": "Manga18fx",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": true,
+      "description": "Manga18fx 英文成人韩漫（Manhwa）。不需要登录。",
+      "manifest": "comics/manga18fx.idjplugin"
+    }
+  ]
+}

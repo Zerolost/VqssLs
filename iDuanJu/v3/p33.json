@@ -1,0 +1,14 @@
+{
+  "name": "源33 绅士漫画",
+  "plugins": [
+    {
+      "id": "com.iduanju.hp.wnacg",
+      "name": "绅士漫画",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": true,
+      "description": "汉化漫画与图集，支持多话合集和自动切换线路 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "manifest": "comics/wnacg.idjplugin"
+    }
+  ]
+}

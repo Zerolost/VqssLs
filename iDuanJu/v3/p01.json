@@ -1,0 +1,14 @@
+{
+  "name": "源1 18comic 禁漫",
+  "plugins": [
+    {
+      "id": "com.idj.bundled.jm18comic",
+      "name": "18comic 禁漫",
+      "version": "1.0.1",
+      "type": "comic",
+      "adult": true,
+      "description": "18comic（禁漫天堂）中文成人漫画。自动轮换镜像（发布页 jmcomicgo.org），Cloudflare 在本插件独立的隐藏网页里验证，图片分段由 App 原生还原。",
+      "manifest": "comics/jm18comic.idjplugin"
+    }
+  ]
+}
