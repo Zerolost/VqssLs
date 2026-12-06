@@ -1,0 +1,9 @@
+# Hiyo（Codex API 站）· 由 Surge 规则集转换，策略默认 proxy
+host-suffix, hiyo.top, proxy
+host, codexfree.xiaotuxp.com, proxy
+host-suffix, airwallex.com, proxy
+host-suffix, stripe.com, proxy
+host, challenges.cloudflare.com, proxy
+host-suffix, linux.do, proxy
+ip-cidr, 43.174.246.42/32, proxy, no-resolve
+ip-cidr, 43.174.247.42/32, proxy, no-resolve
