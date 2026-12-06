@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 - 包子漫画 · Komikindo（含百合 Yuri 分类） · 墨恋漫画
 - 百合会漫画（中文百合漫画）、Dynasty Reader（英文百合漫画）、MangaKatana·百合、MangaBuddy·百合（英文百合分类）、动漫啦漫画（中文，含百合）、MangaRead·百合（英文 Shoujo Ai）
 
-小说（11）
+小说（12）
 
 - 中文成人文学·长篇：book.xbookcn.net，热门/全部/都市/穿越/言情/黑暗/通俗七类书库，书名检索，章节按页续拉
 - 中文成人文学·短篇：blog.xbookcn.net，精选与三十余个题材分类，站内搜索
@@ -32,6 +32,7 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 - 百合会小说：中文百合原创/同人，原创小说与二次元、三次元同人三分类，章节无需登录可读
 - カクヨム·百合：日本カクヨム 百合标签免费 Web 小说，日文原文，详情含完整话目录
 - 全本小说网：中文全本小说（玄幻/都市/言情/耽美等分类），站内搜索，完整目录与正文
+- 蚂蚁文学：中文全本小说（玄幻/武侠/都市/历史/科幻/言情等 13 个分类），完整目录与正文
 
 ## 动漫（1）
 

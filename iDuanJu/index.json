@@ -308,6 +308,15 @@
       "manifest": "music/netease.idjplugin"
     },
     {
+      "id": "com.zerolost.idj.novel.mayiwx",
+      "name": "蚂蚁文学",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": false,
+      "description": "蚂蚁文学（mayiwx.com）：中文全本小说在线阅读，分类列表、完整目录与正文，服务端渲染",
+      "manifest": "novels/mayiwx.idjplugin"
+    },
+    {
       "id": "com.zerolost.idj.music.kuwo",
       "name": "酷我音乐",
       "version": "1.0.0",
