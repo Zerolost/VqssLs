@@ -335,6 +335,15 @@
       "manifest": "music/kuwo.idjplugin"
     },
     {
+      "id": "com.zerolost.idj.novel.hjwzw",
+      "name": "黃金屋中文",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": false,
+      "description": "黃金屋中文（hjwzw.com）：繁中全本小说，29 个分类按频道浏览，详情含完整目录，正文取自手机版页面",
+      "manifest": "novels/hjwzw.idjplugin"
+    },
+    {
       "id": "com.zerolost.idj.comic.moelian",
       "name": "墨恋漫画",
       "version": "1.0.2",
