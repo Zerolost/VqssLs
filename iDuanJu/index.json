@@ -76,7 +76,7 @@
     {
       "id": "com.zerolost.idj.video.hanime1",
       "name": "Hanime1（R18 里番）",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "video",
       "adult": true,
       "description": "Hanime1.me：中文界面的 R18 里番站，标题带『中文字幕』标记，站内搜索与多分辨率直链播放",
@@ -274,7 +274,7 @@
     {
       "id": "com.zerolost.idj.video.yhdm",
       "name": "樱花动漫",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "type": "video",
       "adult": false,
       "description": "樱花动漫（yhdm.one）：中文动漫在线观看，多线路 HLS 取流，支持搜索、追番详情与分集播放",
