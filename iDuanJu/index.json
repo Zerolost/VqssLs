@@ -325,5 +325,27 @@
       "description": "樱花动漫（yhdm.one）：中文动漫在线观看，多线路 HLS 取流，支持搜索、追番详情与分集播放",
       "manifest": "videos/yhdm.idjplugin"
     }
+  ],
+  "cms": [
+    {
+      "name": "量子资源（含动漫）",
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "非凡资源（含动漫）",
+      "api": "https://cj.ffzyapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "无尽资源（含动漫）",
+      "api": "https://api.wujinapi.me/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "电影天堂采集（含动漫）",
+      "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/",
+      "adult": false
+    }
   ]
 }

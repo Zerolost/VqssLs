@@ -37,6 +37,10 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 
 - 樱花动漫（yhdm.one）：中文动漫在线观看，搜索、分集与多线路 HLS 取流
 
+## 采集站（CMS，4）
+
+量子资源、非凡资源、无尽资源、电影天堂采集：含「动漫片」分类，按苹果 CMS 接口接入（App 内置适配器）
+
 ## 音乐（5）
 
 - 网易云音乐：搜索、排行榜、歌单、每日推荐、私人 FM、歌词、歌手与专辑页，支持扫码登录
