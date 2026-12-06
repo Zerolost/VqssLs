@@ -338,6 +338,11 @@
       "adult": false
     },
     {
+      "name": "JK资源（成人动漫）",
+      "api": "https://jkunzyapi.com/api.php/provide/vod/",
+      "adult": true
+    },
+    {
       "name": "LJ资源（含动漫）",
       "api": "https://apilj.com/api.php/provide/vod/",
       "adult": false
@@ -388,6 +393,11 @@
       "adult": false
     },
     {
+      "name": "日月资源（含动漫）",
+      "api": "https://cj.rycjapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
       "name": "暴风资源（含动漫）",
       "api": "https://bfzyapi.com/api.php/provide/vod/",
       "adult": false
@@ -418,6 +428,11 @@
       "adult": false
     },
     {
+      "name": "爱奇艺资源（含动漫）",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
       "name": "牛牛资源（含动漫）",
       "api": "https://api.niuniuzy.me/api.php/provide/vod/",
       "adult": false
@@ -435,6 +450,11 @@
     {
       "name": "百度资源（含动漫）",
       "api": "https://api.apibdzy.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "百花资源（含动漫）",
+      "api": "https://bhziyuan.com/api.php/provide/vod/",
       "adult": false
     },
     {
@@ -478,8 +498,18 @@
       "adult": false
     },
     {
+      "name": "雨兔资源（含动漫）",
+      "api": "https://apiyutu.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
       "name": "非凡资源（含动漫）",
       "api": "https://cj.ffzyapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "风花资源（含动漫）",
+      "api": "https://fhapi9.com/api.php/provide/vod/",
       "adult": false
     },
     {
