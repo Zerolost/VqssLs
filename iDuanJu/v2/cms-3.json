@@ -3,6 +3,11 @@
   "plugins": [],
   "cms": [
     {
+      "name": "爱坤资源（含动漫）",
+      "api": "https://ikunzyapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
       "name": "牛牛资源（含动漫）",
       "api": "https://api.niuniuzy.me/api.php/provide/vod/",
       "adult": false
@@ -10,6 +15,11 @@
     {
       "name": "猫眼资源（含动漫）",
       "api": "https://api.maoyanapi.top/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "电影天堂·M3U8线路（含动漫）",
+      "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/",
       "adult": false
     },
     {
@@ -43,13 +53,28 @@
       "adult": false
     },
     {
+      "name": "红牛·M3U8线路（含动漫）",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
+      "adult": false
+    },
+    {
       "name": "红牛资源（含动漫）",
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
       "adult": false
     },
     {
+      "name": "红红·M3U8线路（含动漫）",
+      "api": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8/",
+      "adult": false
+    },
+    {
       "name": "红红资源（含动漫）",
       "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "茅台·云线路（含动漫）",
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtyun/",
       "adult": false
     },
     {
@@ -70,6 +95,11 @@
     {
       "name": "量子资源（含动漫）",
       "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "金鹰·M3U8线路（含动漫）",
+      "api": "https://jinyingzy.com/api.php/provide/vod/from/jinyingm3u8/",
       "adult": false
     },
     {
