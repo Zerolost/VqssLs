@@ -8,6 +8,11 @@
       "adult": false
     },
     {
+      "name": "素博资源（含动漫）",
+      "api": "https://subocaiji.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
       "name": "索尼资源（含动漫）",
       "api": "https://suoniapi.com/api.php/provide/vod/",
       "adult": false
