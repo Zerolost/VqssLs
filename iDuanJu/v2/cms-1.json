@@ -43,6 +43,11 @@
       "adult": false
     },
     {
+      "name": "光速·M3U8线路（含动漫）",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+      "adult": false
+    },
+    {
       "name": "光速资源（含动漫）",
       "api": "https://api.guangsuapi.com/api.php/provide/vod/",
       "adult": false
@@ -60,11 +65,6 @@
     {
       "name": "天涯资源（含动漫）",
       "api": "https://tyyszy.com/api.php/provide/vod/",
-      "adult": false
-    },
-    {
-      "name": "无尽备用（含动漫）",
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
       "adult": false
     }
   ]
