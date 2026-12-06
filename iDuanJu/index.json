@@ -416,6 +416,26 @@
       "name": "木机资源（含动漫）",
       "api": "https://mujiziyuan00.com/api.php/provide/vod/",
       "adult": false
+    },
+    {
+      "name": "百度资源（含动漫）",
+      "api": "https://api.apibdzy.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "魔都CC资源（含动漫）",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "红红资源（含动漫）",
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "无尽备用（含动漫）",
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "adult": false
     }
   ]
 }
