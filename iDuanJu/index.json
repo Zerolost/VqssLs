@@ -381,6 +381,26 @@
       "name": "茅台资源（含动漫）",
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod/",
       "adult": false
+    },
+    {
+      "name": "索尼资源（含动漫）",
+      "api": "https://suoniapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "金鹰资源（含动漫）",
+      "api": "https://jinyingzy.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "光速资源（含动漫）",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "360资源（含动漫）",
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "adult": false
     }
   ]
 }
