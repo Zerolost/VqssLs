@@ -39,11 +39,10 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 
 ## 采集站（CMS，独立订阅）
 
-采集站单独拆成 3 个订阅，避免某个接口失效导致整份订阅导入失败：
+采集站单独拆成订阅，只保留普通向接口；成人向单独一份，需在「片源管理」开启成人内容后导入使用：
 
-- `cms-1.json`、`cms-2.json`、`cms-3.json`（与主订阅同目录）
-- 每个包含约 14 个苹果 CMS 接口，均含「动漫 / 卡通动漫 / 成人动漫」等分类
-- 标了成人内容的采集站要在「片源管理」开启成人内容后才会显示
+- `cms-1.json`、`cms-2.json`：普通向苹果 CMS 接口（含动漫分类）
+- `cms-adult.json`：成人动漫接口
 
 ## 音乐（5）
 

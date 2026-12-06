@@ -13,16 +13,6 @@
       "adult": false
     },
     {
-      "name": "Hsck资源（含动漫）",
-      "api": "https://hsckzy888.com/api.php/provide/vod/",
-      "adult": true
-    },
-    {
-      "name": "JK资源（成人动漫）",
-      "api": "https://jkunzyapi.com/api.php/provide/vod/",
-      "adult": true
-    },
-    {
       "name": "LJ资源（含动漫）",
       "api": "https://apilj.com/api.php/provide/vod/",
       "adult": false
@@ -31,11 +21,6 @@
       "name": "LSB资源（含动漫）",
       "api": "https://apilsbzy1.com/api.php/provide/vod/",
       "adult": false
-    },
-    {
-      "name": "SLAP资源（成人动漫）",
-      "api": "https://slapibf.com/api.php/provide/vod/",
-      "adult": true
     },
     {
       "name": "Subo资源（含动漫）",
@@ -70,6 +55,16 @@
     {
       "name": "无尽备用（含动漫）",
       "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "无尽资源（含动漫）",
+      "api": "https://api.wujinapi.me/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "日月资源（含动漫）",
+      "api": "https://cj.rycjapi.com/api.php/provide/vod/",
       "adult": false
     }
   ]
