@@ -3,6 +3,21 @@
   "plugins": [],
   "cms": [
     {
+      "name": "厂长·M3U8线路（含动漫）",
+      "api": "https://api.changzhang.tv/api.php/provide/vod/from/changzhangm3u8/",
+      "adult": false
+    },
+    {
+      "name": "厂长资源（含动漫）",
+      "api": "https://api.changzhang.tv/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "天涯资源（含动漫）",
+      "api": "https://tyyszy.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
       "name": "无尽备用（含动漫）",
       "api": "https://api.wujinapi.com/api.php/provide/vod/",
       "adult": false
@@ -50,21 +65,6 @@
     {
       "name": "爱坤资源（含动漫）",
       "api": "https://ikunzyapi.com/api.php/provide/vod/",
-      "adult": false
-    },
-    {
-      "name": "牛牛资源（含动漫）",
-      "api": "https://api.niuniuzy.me/api.php/provide/vod/",
-      "adult": false
-    },
-    {
-      "name": "猫眼资源（含动漫）",
-      "api": "https://api.maoyanapi.top/api.php/provide/vod/",
-      "adult": false
-    },
-    {
-      "name": "电影天堂采集（含动漫）",
-      "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/",
       "adult": false
     }
   ]

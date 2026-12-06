@@ -3,6 +3,21 @@
   "plugins": [],
   "cms": [
     {
+      "name": "牛牛资源（含动漫）",
+      "api": "https://api.niuniuzy.me/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "猫眼资源（含动漫）",
+      "api": "https://api.maoyanapi.top/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "电影天堂采集（含动漫）",
+      "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
       "name": "百度资源（含动漫）",
       "api": "https://api.apibdzy.com/api.php/provide/vod/",
       "adult": false
