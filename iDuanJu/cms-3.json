@@ -108,6 +108,11 @@
       "adult": false
     },
     {
+      "name": "镁光资源（含动漫）",
+      "api": "https://caiji.mgzyapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
       "name": "闪电资源（含动漫）",
       "api": "https://sdzyapi.com/api.php/provide/vod/",
       "adult": false
