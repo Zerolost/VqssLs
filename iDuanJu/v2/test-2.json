@@ -1,0 +1,11 @@
+{
+  "name": "诊断 非凡资源",
+  "plugins": [],
+  "cms": [
+    {
+      "name": "非凡资源",
+      "api": "https://cj.ffzyapi.com/api.php/provide/vod/",
+      "adult": false
+    }
+  ]
+}

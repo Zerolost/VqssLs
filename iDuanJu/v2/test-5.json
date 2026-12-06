@@ -1,0 +1,11 @@
+{
+  "name": "诊断 索尼资源",
+  "plugins": [],
+  "cms": [
+    {
+      "name": "索尼资源",
+      "api": "https://suoniapi.com/api.php/provide/vod/",
+      "adult": false
+    }
+  ]
+}

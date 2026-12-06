@@ -1,0 +1,11 @@
+{
+  "name": "诊断 电影天堂采集",
+  "plugins": [],
+  "cms": [
+    {
+      "name": "电影天堂采集",
+      "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/",
+      "adult": false
+    }
+  ]
+}

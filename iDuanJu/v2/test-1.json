@@ -1,0 +1,11 @@
+{
+  "name": "诊断 量子资源",
+  "plugins": [],
+  "cms": [
+    {
+      "name": "量子资源",
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "adult": false
+    }
+  ]
+}
