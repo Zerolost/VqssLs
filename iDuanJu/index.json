@@ -74,6 +74,15 @@
       "manifest": "comics/gelbooru.idjplugin"
     },
     {
+      "id": "com.zerolost.idj.video.hanime1",
+      "name": "Hanime1（R18 里番）",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": true,
+      "description": "Hanime1.me：中文界面的 R18 里番站，标题带『中文字幕』标记，站内搜索与多分辨率直链播放",
+      "manifest": "videos/hanime1.idjplugin"
+    },
+    {
       "id": "com.idj.bundled.komikindo",
       "name": "Komikindo",
       "version": "1.0.2",
