@@ -13,7 +13,7 @@
     {
       "id": "com.zerolost.idj.novel.25zw",
       "name": "25中文网",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "novel",
       "adult": false,
       "description": "25中文网（25zw.com）：中文全本小说，6 大分类按页翻，详情含完整目录（一次即可拉全），正文分章阅读",
@@ -274,7 +274,7 @@
     {
       "id": "com.zerolost.idj.novel.czbooks",
       "name": "小说狂人",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "novel",
       "adult": false,
       "description": "小说狂人（czbooks.net）：十二万部免费繁体小说，含耽美、百合、情色工口与短篇分类，分类按页翻，详情含完整目录，正文按行解析",
