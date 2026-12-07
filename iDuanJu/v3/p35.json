@@ -8,7 +8,7 @@
       "type": "music",
       "adult": false,
       "description": "酷我音乐（kuwo.cn）：站内搜索、免费曲目直链播放与逐行歌词，无需登录",
-      "manifest": "music/kuwo.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/music/kuwo.idjplugin"
     }
   ]
 }

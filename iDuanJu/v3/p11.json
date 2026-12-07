@@ -4,11 +4,11 @@
     {
       "id": "com.zerolost.idj.comic.mangabuddy",
       "name": "MangaBuddy·百合",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "comic",
       "adult": false,
       "description": "MangaBuddy 百合（Yuri）分类：英文百合漫画，分类按页翻，详情含全话目录，章节图片直连 CDN",
-      "manifest": "comics/mangabuddy.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/mangabuddy.idjplugin"
     }
   ]
 }

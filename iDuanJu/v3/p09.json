@@ -4,11 +4,11 @@
     {
       "id": "com.idj.bundled.komikindo",
       "name": "Komikindo",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "comic",
       "adult": true,
       "description": "Komikindo（印尼语）成人漫画 / 同人 / 韩漫。图片需要 Referer，插件已处理。",
-      "manifest": "comics/komikindo.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/komikindo.idjplugin"
     }
   ]
 }

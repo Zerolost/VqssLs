@@ -8,7 +8,7 @@
       "type": "comic",
       "adult": true,
       "description": "二次元图片图集，保留站内安全、擦边与 R18 分级 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "comics/danbooru.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/danbooru.idjplugin"
     }
   ]
 }

@@ -4,11 +4,11 @@
     {
       "id": "com.zerolost.idj.novel.kakuyomu",
       "name": "カクヨム·百合",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "novel",
       "adult": false,
       "description": "カクヨム（kakuyomu.jp）百合标签免费 Web 小说：标签页按人气浏览，详情含完整话目录与简介，正文按话读取，日文原文",
-      "manifest": "novels/kakuyomu.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/kakuyomu.idjplugin"
     }
   ]
 }

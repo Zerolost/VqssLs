@@ -4,11 +4,11 @@
     {
       "id": "com.zerolost.idj.comic.moelian",
       "name": "墨恋漫画",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "type": "comic",
       "adult": false,
       "description": "墨恋（moelian.longlian.online）：百合向漫画与同人志，列表按页翻，详情含完整话目录，图片直连对象存储",
-      "manifest": "comics/moelian.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/moelian.idjplugin"
     }
   ]
 }

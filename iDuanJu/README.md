@@ -10,9 +10,15 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 
 在 App 里：我的 → 插件 → 右上角导入 → 粘贴上面的订阅地址。成人源需要先在「片源管理」里打开成人内容并通过 Face ID，才会显示。
 
+`index.json`、`v2/index.json`、`v3/index.json` 统一引用插件绝对地址，旧版本子目录相对路径导致的 404 已修复。订阅 JSON 不是苹果 CMS 接口，不应填入要求 `/api.php/provide/vod/` 的单站接口输入框。
+
+恢复后的扩展任务每 30 分钟一轮，连续 5 轮真实搜索没有新增可用源时停止。镜像、专线拆分和缓存补丁不计作新增来源。
+
 ## 内容
 
-漫画（19）
+漫画（20）
+
+- WEBTOON 繁中：官方公開漫畫；校園、日常、搞笑、奇幻冒險、台灣原創、BL／GL、愛情、劇情八類。只讀公開章節，不繞過付費或 App 專屬限制；封面和正文圖均保留防盜鏈所需請求頭。
 
 - 18comic 禁漫 · 绅士漫画 · Manga18fx · E-Hentai · nhentai
 - Danbooru · Gelbooru · yande.re · NudeCosplay · CosplayTele
@@ -35,7 +41,7 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 - 蚂蚁文学：中文全本小说（玄幻/武侠/都市/历史/科幻/言情等 13 个分类），完整目录与正文
 - 千千小说网：中文全本小说（玄幻/修真/都市/历史/网游/科幻/恐怖/其他 8 类），完整目录与正文
 - 黃金屋中文：繁中全本小说，11 个频道分类，完整目录与正文（站点无搜索）
-- 25中文网：中文全本小说，6 大分类（玄幻/武侠/都市/历史/推理/网游），一次拉全目录（实测 1993 章）
+- 25中文网：6 大分类（玄幻/武侠/都市/历史/推理/网游）、封面、完整目录与正文；搜索端点当前异常，已停用搜索，避免将热门推荐误作结果。
 
 ## 动漫（3）
 

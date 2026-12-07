@@ -4,11 +4,11 @@
     {
       "id": "com.iduanju.hp.nudecosplay",
       "name": "NudeCosplay",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "type": "comic",
       "adult": true,
       "description": "NudeCosplay（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "comics/nudecosplay.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/nudecosplay.idjplugin"
     }
   ]
 }

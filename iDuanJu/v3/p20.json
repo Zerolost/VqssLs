@@ -4,11 +4,11 @@
     {
       "id": "com.zerolost.idj.novel.xbookcn.short",
       "name": "中文成人文学·短篇",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "novel",
       "adult": true,
       "description": "中文成人文学网短篇频道（blog.xbookcn.net）：精选作品与三十余个题材分类，一万六千余篇短篇情色小说，支持站内搜索与分页续拉",
-      "manifest": "novels/xbookcn-short.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/xbookcn-short.idjplugin"
     }
   ]
 }

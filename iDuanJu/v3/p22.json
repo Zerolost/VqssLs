@@ -8,7 +8,7 @@
       "type": "music",
       "adult": false,
       "description": "免登录聚合网易云/QQ/酷狗/汽水四平台搜歌、热榜、推荐歌单与歌词，专为搭配洛雪自定义音源（.js）播放无损直链而设计",
-      "manifest": "music/catalog.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/music/catalog.idjplugin"
     }
   ]
 }

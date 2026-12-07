@@ -8,7 +8,7 @@
       "type": "comic",
       "adult": true,
       "description": "海量同人志，官方 API，支持标签语法与语言过滤 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "comics/nhentai.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/nhentai.idjplugin"
     }
   ]
 }

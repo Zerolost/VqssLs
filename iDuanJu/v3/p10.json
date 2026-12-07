@@ -8,7 +8,7 @@
       "type": "comic",
       "adult": true,
       "description": "Manga18fx 英文成人韩漫（Manhwa）。不需要登录。",
-      "manifest": "comics/manga18fx.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/manga18fx.idjplugin"
     }
   ]
 }

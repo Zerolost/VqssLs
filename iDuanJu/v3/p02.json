@@ -4,11 +4,11 @@
     {
       "id": "com.zerolost.idj.novel.52shuku",
       "name": "52书库",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "novel",
       "adult": false,
       "description": "52书库（52shuku.net）：耽美、GL百合、言情与男频小说，分类书单按页翻，书籍正文按页连载，站内书名搜索",
-      "manifest": "novels/52shuku.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/52shuku.idjplugin"
     }
   ]
 }

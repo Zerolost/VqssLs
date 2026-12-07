@@ -4,11 +4,11 @@
     {
       "id": "com.zerolost.idj.video.yhdm",
       "name": "樱花动漫",
-      "version": "1.0.2",
+      "version": "1.0.5",
       "type": "video",
       "adult": false,
       "description": "樱花动漫（yhdm.one）：中文动漫在线观看，多线路 HLS 取流，支持搜索、追番详情与分集播放",
-      "manifest": "videos/yhdm.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/videos/yhdm.idjplugin"
     }
   ]
 }

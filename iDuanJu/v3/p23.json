@@ -4,11 +4,11 @@
     {
       "id": "com.zerolost.idj.novel.quanben",
       "name": "全本小说网",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "novel",
       "adult": false,
       "description": "全本小说网（quanben.io）：中文全本小说在线阅读，分类（玄幻/都市/言情/耽美等）按页翻，站内搜索，完整目录与正文，UTF-8 服务端渲染",
-      "manifest": "novels/quanben.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/quanben.idjplugin"
     }
   ]
 }

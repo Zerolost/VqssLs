@@ -4,11 +4,11 @@
     {
       "id": "com.zerolost.idj.comic.dongmanla",
       "name": "动漫啦漫画",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "comic",
       "adult": false,
       "description": "动漫啦（dongman.la）：中文漫画在线阅读，支持站内搜索、详情与直链图片，含百合题材",
-      "manifest": "comics/dongmanla.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/dongmanla.idjplugin"
     }
   ]
 }

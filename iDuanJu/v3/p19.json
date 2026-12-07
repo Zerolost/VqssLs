@@ -4,11 +4,11 @@
     {
       "id": "com.zerolost.idj.novel.bkneng",
       "name": "不可能的世界",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "novel",
       "adult": false,
       "description": "不可能的世界（wenxue.bkneng.com）：女频与男频原创小说，详情页含封面、简介与完整目录，正文按章读取",
-      "manifest": "novels/bkneng.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/bkneng.idjplugin"
     }
   ]
 }

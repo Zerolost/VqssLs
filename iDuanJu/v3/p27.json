@@ -4,11 +4,11 @@
     {
       "id": "com.zerolost.idj.novel.czbooks",
       "name": "小说狂人",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "type": "novel",
       "adult": false,
       "description": "小说狂人（czbooks.net）：十二万部免费繁体小说，含耽美、百合、情色工口与短篇分类，分类按页翻，详情含完整目录，正文按行解析",
-      "manifest": "novels/czbooks.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/czbooks.idjplugin"
     }
   ]
 }

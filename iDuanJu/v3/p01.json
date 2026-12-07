@@ -8,7 +8,7 @@
       "type": "comic",
       "adult": true,
       "description": "18comic（禁漫天堂）中文成人漫画。自动轮换镜像（发布页 jmcomicgo.org），Cloudflare 在本插件独立的隐藏网页里验证，图片分段由 App 原生还原。",
-      "manifest": "comics/jm18comic.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/jm18comic.idjplugin"
     }
   ]
 }

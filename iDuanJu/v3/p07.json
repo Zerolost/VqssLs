@@ -8,7 +8,7 @@
       "type": "comic",
       "adult": true,
       "description": "历史最悠久的画廊站，标签体系完善；登录后可切换里站 ExHentai ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "comics/ehentai.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/ehentai.idjplugin"
     }
   ]
 }

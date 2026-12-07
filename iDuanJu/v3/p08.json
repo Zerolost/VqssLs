@@ -8,7 +8,7 @@
       "type": "comic",
       "adult": true,
       "description": "成人美图画廊，支持评分排序、搜索与原图 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "comics/gelbooru.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/gelbooru.idjplugin"
     }
   ]
 }

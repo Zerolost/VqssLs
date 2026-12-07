@@ -8,16 +8,16 @@
       "type": "comic",
       "adult": true,
       "description": "18comic（禁漫天堂）中文成人漫画。自动轮换镜像（发布页 jmcomicgo.org），Cloudflare 在本插件独立的隐藏网页里验证，图片分段由 App 原生还原。",
-      "manifest": "comics/jm18comic.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/jm18comic.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.25zw",
       "name": "25中文网",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "type": "novel",
       "adult": false,
-      "description": "25中文网（25zw.com）：中文全本小说，6 大分类按页翻，详情含完整目录（一次即可拉全），正文分章阅读",
-      "manifest": "novels/25zw.idjplugin"
+      "description": "25中文网（25zw.com）：6 大分类、封面、完整目录与分章正文；站点搜索暂不可用，已隐藏，避免误返回热门推荐",
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/25zw.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.52shuku",
@@ -26,7 +26,7 @@
       "type": "novel",
       "adult": false,
       "description": "52书库（52shuku.net）：耽美、GL百合、言情与男频小说，分类书单按页翻，书籍正文按页连载，站内书名搜索",
-      "manifest": "novels/52shuku.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/52shuku.idjplugin"
     },
     {
       "id": "com.zerolost.idj.music.audius",
@@ -35,7 +35,7 @@
       "type": "music",
       "adult": false,
       "description": "Audius 去中心化音乐平台：曲库搜索、热门榜单与直接流播放，无需登录",
-      "manifest": "music/audius.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/music/audius.idjplugin"
     },
     {
       "id": "com.iduanju.hp.cosplaytele",
@@ -44,7 +44,7 @@
       "type": "comic",
       "adult": true,
       "description": "CosplayTele（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "comics/cosplaytele.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/cosplaytele.idjplugin"
     },
     {
       "id": "com.iduanju.hp.danbooru",
@@ -53,7 +53,7 @@
       "type": "comic",
       "adult": true,
       "description": "二次元图片图集，保留站内安全、擦边与 R18 分级 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "comics/danbooru.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/danbooru.idjplugin"
     },
     {
       "id": "com.zerolost.idj.comic.dynasty",
@@ -62,7 +62,7 @@
       "type": "comic",
       "adult": false,
       "description": "Dynasty Reader（dynasty-scans.com）：英文百合漫画与同人志最大站之一，系列目录按页翻，章节图片直连",
-      "manifest": "comics/dynasty.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/dynasty.idjplugin"
     },
     {
       "id": "com.iduanju.hp.ehentai",
@@ -71,7 +71,7 @@
       "type": "comic",
       "adult": true,
       "description": "历史最悠久的画廊站，标签体系完善；登录后可切换里站 ExHentai ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "comics/ehentai.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/ehentai.idjplugin"
     },
     {
       "id": "com.iduanju.hp.gelbooru",
@@ -80,7 +80,7 @@
       "type": "comic",
       "adult": true,
       "description": "成人美图画廊，支持评分排序、搜索与原图 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "comics/gelbooru.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/gelbooru.idjplugin"
     },
     {
       "id": "com.zerolost.idj.video.hanime1",
@@ -89,7 +89,7 @@
       "type": "video",
       "adult": true,
       "description": "Hanime1.me：中文界面的 R18 里番站，标题带『中文字幕』标记，站内搜索与多分辨率直链播放",
-      "manifest": "videos/hanime1.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/videos/hanime1.idjplugin"
     },
     {
       "id": "com.zerolost.idj.video.hdm18",
@@ -98,7 +98,7 @@
       "type": "video",
       "adult": true,
       "description": "hdm18.com：中文界面 R18 里番/3D 动漫，里番·泡面番·2D/3DCG 分类、排行榜与站内搜索，播放走官方 JSON 接口，标题自带中字标记",
-      "manifest": "videos/hdm18.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/videos/hdm18.idjplugin"
     },
     {
       "id": "com.idj.bundled.komikindo",
@@ -107,7 +107,7 @@
       "type": "comic",
       "adult": true,
       "description": "Komikindo（印尼语）成人漫画 / 同人 / 韩漫。图片需要 Referer，插件已处理。",
-      "manifest": "comics/komikindo.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/komikindo.idjplugin"
     },
     {
       "id": "com.idj.bundled.manga18fx",
@@ -116,7 +116,7 @@
       "type": "comic",
       "adult": true,
       "description": "Manga18fx 英文成人韩漫（Manhwa）。不需要登录。",
-      "manifest": "comics/manga18fx.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/manga18fx.idjplugin"
     },
     {
       "id": "com.zerolost.idj.comic.mangabuddy",
@@ -125,7 +125,7 @@
       "type": "comic",
       "adult": false,
       "description": "MangaBuddy 百合（Yuri）分类：英文百合漫画，分类按页翻，详情含全话目录，章节图片直连 CDN",
-      "manifest": "comics/mangabuddy.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/mangabuddy.idjplugin"
     },
     {
       "id": "com.zerolost.idj.comic.mangakatana",
@@ -134,7 +134,7 @@
       "type": "comic",
       "adult": false,
       "description": "MangaKatana 百合（Yuri）分类：英文百合漫画，分类按页翻，详情含全话目录，章节图片直连",
-      "manifest": "comics/mangakatana.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/mangakatana.idjplugin"
     },
     {
       "id": "com.zerolost.idj.comic.mangaread",
@@ -143,7 +143,7 @@
       "type": "comic",
       "adult": false,
       "description": "MangaRead（mangaread.org）Shoujo Ai / 百合分类：英文百合漫画，分类与搜索、完整话目录、章节图片直连",
-      "manifest": "comics/mangaread.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/mangaread.idjplugin"
     },
     {
       "id": "com.iduanju.hp.nhentai",
@@ -152,7 +152,7 @@
       "type": "comic",
       "adult": true,
       "description": "海量同人志，官方 API，支持标签语法与语言过滤 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "comics/nhentai.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/nhentai.idjplugin"
     },
     {
       "id": "com.iduanju.hp.nudecosplay",
@@ -161,7 +161,7 @@
       "type": "comic",
       "adult": true,
       "description": "NudeCosplay（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "comics/nudecosplay.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/nudecosplay.idjplugin"
     },
     {
       "id": "com.iduanju.music.qq",
@@ -170,7 +170,16 @@
       "type": "music",
       "adult": false,
       "description": "QQ 音乐外部插件：搜歌、官方榜单、推荐歌单、歌词翻译、网页登录与音频解析",
-      "manifest": "music/qq.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/music/qq.idjplugin"
+    },
+    {
+      "id": "com.zerolost.idj.comic.webtoon.zh-hant",
+      "name": "WEBTOON 繁中",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": false,
+      "description": "LINE WEBTOON 繁體中文官方公開作品，按類別瀏覽、搜尋、分話閱讀；跳過標記為不適宜兒少的作品。只抓可公開閱讀章節，付費章節由官方頁面決定。",
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/webtoon-zhhant.idjplugin"
     },
     {
       "id": "com.iduanju.hp.yandere",
@@ -179,7 +188,7 @@
       "type": "comic",
       "adult": true,
       "description": "成人插画图库，支持评分排序、搜索与原图 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "comics/yandere.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/yandere.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.kakuyomu",
@@ -188,7 +197,7 @@
       "type": "novel",
       "adult": false,
       "description": "カクヨム（kakuyomu.jp）百合标签免费 Web 小说：标签页按人气浏览，详情含完整话目录与简介，正文按话读取，日文原文",
-      "manifest": "novels/kakuyomu.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/kakuyomu.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.bkneng",
@@ -197,7 +206,7 @@
       "type": "novel",
       "adult": false,
       "description": "不可能的世界（wenxue.bkneng.com）：女频与男频原创小说，详情页含封面、简介与完整目录，正文按章读取",
-      "manifest": "novels/bkneng.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/bkneng.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.xbookcn.short",
@@ -206,7 +215,7 @@
       "type": "novel",
       "adult": true,
       "description": "中文成人文学网短篇频道（blog.xbookcn.net）：精选作品与三十余个题材分类，一万六千余篇短篇情色小说，支持站内搜索与分页续拉",
-      "manifest": "novels/xbookcn-short.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/xbookcn-short.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.xbookcn",
@@ -215,7 +224,7 @@
       "type": "novel",
       "adult": true,
       "description": "中文成人文学网长篇频道（book.xbookcn.net）：热门/全部/都市/穿越/言情/黑暗/通俗七类书库，按书名检索，章节分页续拉，正文按段落解析",
-      "manifest": "novels/xbookcn-long.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/xbookcn-long.idjplugin"
     },
     {
       "id": "com.iduanju.music.catalog",
@@ -224,7 +233,7 @@
       "type": "music",
       "adult": false,
       "description": "免登录聚合网易云/QQ/酷狗/汽水四平台搜歌、热榜、推荐歌单与歌词，专为搭配洛雪自定义音源（.js）播放无损直链而设计",
-      "manifest": "music/catalog.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/music/catalog.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.quanben",
@@ -233,7 +242,7 @@
       "type": "novel",
       "adult": false,
       "description": "全本小说网（quanben.io）：中文全本小说在线阅读，分类（玄幻/都市/言情/耽美等）按页翻，站内搜索，完整目录与正文，UTF-8 服务端渲染",
-      "manifest": "novels/quanben.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/quanben.idjplugin"
     },
     {
       "id": "com.zerolost.idj.comic.dongmanla",
@@ -242,7 +251,7 @@
       "type": "comic",
       "adult": false,
       "description": "动漫啦（dongman.la）：中文漫画在线阅读，支持站内搜索、详情与直链图片，含百合题材",
-      "manifest": "comics/dongmanla.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/dongmanla.idjplugin"
     },
     {
       "id": "com.iduanju.comic.baozimh",
@@ -251,7 +260,7 @@
       "type": "comic",
       "adult": false,
       "description": "国漫 / 日漫 / 韩漫中文漫画源（多镜像自动回退）",
-      "manifest": "comics/baozimh.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/baozimh.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.77xsw",
@@ -260,7 +269,7 @@
       "type": "novel",
       "adult": false,
       "description": "千千小说网（77xsw.cc）：中文全本小说在线阅读，8 个分类按页翻，完整目录与正文，UTF-8 服务端渲染",
-      "manifest": "novels/77xsw.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/77xsw.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.bilinovel",
@@ -269,7 +278,7 @@
       "type": "novel",
       "adult": false,
       "description": "哔哩轻小说（bilinovel.com）：日本轻小说中文文库，排行榜、完本与文库分类，站内搜索，详情含封面简介与分卷目录，正文自动拼接分页",
-      "manifest": "novels/bilinovel.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/bilinovel.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.czbooks",
@@ -278,7 +287,7 @@
       "type": "novel",
       "adult": false,
       "description": "小说狂人（czbooks.net）：十二万部免费繁体小说，含耽美、百合、情色工口与短篇分类，分类按页翻，详情含完整目录，正文按行解析",
-      "manifest": "novels/czbooks.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/czbooks.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.syosetu",
@@ -287,7 +296,7 @@
       "type": "novel",
       "adult": false,
       "description": "小説家になろう（syosetu.com）百合向免费网络小说：按ガールズラブ标签检索，人気/新着/完結分类，详情含简介与全话目录，正文按话读取",
-      "manifest": "novels/syosetu.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/syosetu.idjplugin"
     },
     {
       "id": "com.zerolost.idj.video.yhdm",
@@ -296,7 +305,7 @@
       "type": "video",
       "adult": false,
       "description": "樱花动漫（yhdm.one）：中文动漫在线观看，多线路 HLS 取流，支持搜索、追番详情与分集播放",
-      "manifest": "videos/yhdm.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/videos/yhdm.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.yamibo",
@@ -305,7 +314,7 @@
       "type": "novel",
       "adult": false,
       "description": "百合会（m.yamibo.com）小说区：中文百合原创、二次元与三次元同人，更新/排行/分类浏览，章节无需登录即可阅读",
-      "manifest": "novels/yamibo.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/yamibo.idjplugin"
     },
     {
       "id": "com.zerolost.idj.comic.yamibo",
@@ -314,7 +323,7 @@
       "type": "comic",
       "adult": false,
       "description": "百合会（m.yamibo.com）漫画区：中文百合漫画与同人，列表按页续拉，详情含话目录，图片从站内签名接口取回",
-      "manifest": "comics/yamibo.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/yamibo.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.fushu",
@@ -323,7 +332,7 @@
       "type": "novel",
       "adult": true,
       "description": "福书网（fushutxt.cc）：免费耽美与 GL 百合小说，含现代都市、古代架空、穿越重生、玄幻灵异等分类，正文按页连载，站内搜索",
-      "manifest": "novels/fushu.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/fushu.idjplugin"
     },
     {
       "id": "com.iduanju.hp.wnacg",
@@ -332,7 +341,7 @@
       "type": "comic",
       "adult": true,
       "description": "汉化漫画与图集，支持多话合集和自动切换线路 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "comics/wnacg.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/wnacg.idjplugin"
     },
     {
       "id": "com.iduanju.music.netease",
@@ -341,7 +350,7 @@
       "type": "music",
       "adult": false,
       "description": "网易云音乐外部插件：搜歌、官方榜单、推荐歌单、日推与私人 FM、歌手/专辑、歌词翻译、扫码/网页登录与云歌单同步",
-      "manifest": "music/netease.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/music/netease.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.mayiwx",
@@ -350,7 +359,7 @@
       "type": "novel",
       "adult": false,
       "description": "蚂蚁文学（mayiwx.com）：中文全本小说在线阅读，分类列表、完整目录与正文，服务端渲染",
-      "manifest": "novels/mayiwx.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/mayiwx.idjplugin"
     },
     {
       "id": "com.zerolost.idj.music.kuwo",
@@ -359,7 +368,7 @@
       "type": "music",
       "adult": false,
       "description": "酷我音乐（kuwo.cn）：站内搜索、免费曲目直链播放与逐行歌词，无需登录",
-      "manifest": "music/kuwo.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/music/kuwo.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.hjwzw",
@@ -368,7 +377,7 @@
       "type": "novel",
       "adult": false,
       "description": "黃金屋中文（hjwzw.com）：繁中全本小说，29 个分类按频道浏览，详情含完整目录，正文取自手机版页面",
-      "manifest": "novels/hjwzw.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/hjwzw.idjplugin"
     },
     {
       "id": "com.zerolost.idj.comic.moelian",
@@ -377,7 +386,7 @@
       "type": "comic",
       "adult": false,
       "description": "墨恋（moelian.longlian.online）：百合向漫画与同人志，列表按页翻，详情含完整话目录，图片直连对象存储",
-      "manifest": "comics/moelian.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/moelian.idjplugin"
     }
   ]
 }
