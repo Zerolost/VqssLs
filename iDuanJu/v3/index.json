@@ -13,10 +13,10 @@
     {
       "id": "com.zerolost.idj.novel.25zw",
       "name": "25中文网",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "type": "novel",
       "adult": false,
-      "description": "25中文网（25zw.com）：6 大分类、封面、完整目录与分章正文；站点搜索暂不可用，已隐藏，避免误返回热门推荐",
+      "description": "25中文网（25zw.com）：6 大分类、封面、完整目录与分章正文；搜索请求被站点拒绝，已隐藏搜索能力，避免返回固定热门榜",
       "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/25zw.idjplugin"
     },
     {
@@ -173,9 +173,18 @@
       "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/music/qq.idjplugin"
     },
     {
+      "id": "com.zerolost.idj.novel.solispia",
+      "name": "Solispia 日本小说",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": false,
+      "description": "ソリスピア無料公開小説：恋愛、幻想、SF、ミステリー等；搜索词相关搜索、作品全章节目录，仅获取标记为免费且页面公开的章节，不绕付费点数。",
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/solispia.idjplugin"
+    },
+    {
       "id": "com.zerolost.idj.comic.webtoon.zh-hant",
       "name": "WEBTOON 繁中",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "type": "comic",
       "adult": false,
       "description": "LINE WEBTOON 繁體中文官方公開作品，按類別瀏覽、搜尋、分話閱讀；跳過標記為不適宜兒少的作品。只抓可公開閱讀章節，付費章節由官方頁面決定。",
@@ -191,6 +200,15 @@
       "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/yandere.idjplugin"
     },
     {
+      "id": "com.zerolost.idj.comic.naverwebtoon",
+      "name": "네이버웹툰（韩国）",
+      "version": "1.0.1",
+      "type": "comic",
+      "adult": false,
+      "description": "NAVER WEBTOON 官方韓語漫畫。按星期瀏覽，站內搜尋、完整可見話目錄與官方公開免費章節圖；不讀取付費話。",
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/naverwebtoon.idjplugin"
+    },
+    {
       "id": "com.zerolost.idj.novel.kakuyomu",
       "name": "カクヨム·百合",
       "version": "1.0.2",
@@ -198,6 +216,24 @@
       "adult": false,
       "description": "カクヨム（kakuyomu.jp）百合标签免费 Web 小说：标签页按人气浏览，详情含完整话目录与简介，正文按话读取，日文原文",
       "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/kakuyomu.idjplugin"
+    },
+    {
+      "id": "com.zerolost.idj.comic.kuragebunch",
+      "name": "くらげバンチ（日本語）",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": false,
+      "description": "新潮社の公式くらげバンチ。日本語作品を一覧・検索し、公開RSSで無料公開中の話だけをカタログ表示。話のisPublicフラグを確認して実ページ画像を読み込みます。",
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/kuragebunch.idjplugin"
+    },
+    {
+      "id": "com.zerolost.idj.comic.tonarino-yj",
+      "name": "となりのヤングジャンプ（日本語）",
+      "version": "1.0.1",
+      "type": "comic",
+      "adult": false,
+      "description": "集英社公式のとなりのヤングジャンプ。日本語の連載・読切作品を公開一覧と検索から探し、公開RSS全話目録と公開話画像を表示します。",
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/tonarinoyj.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.bkneng",
@@ -288,6 +324,15 @@
       "adult": false,
       "description": "小说狂人（czbooks.net）：十二万部免费繁体小说，含耽美、百合、情色工口与短篇分类，分类按页翻，详情含完整目录，正文按行解析",
       "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/czbooks.idjplugin"
+    },
+    {
+      "id": "com.zerolost.idj.comic.shonenjumpplus",
+      "name": "少年ジャンプ＋（日本語・全年齢公開話）",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": false,
+      "description": "集英社公式「少年ジャンプ＋」の連載・読切・連載終了作品を一覧と検索で探し、RSSで公開中の無料話だけを目録化。話JSONで公開フラグを確認してページ画像を表示します。",
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/shonenjumpplus.idjplugin"
     },
     {
       "id": "com.zerolost.idj.novel.syosetu",

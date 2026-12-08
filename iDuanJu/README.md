@@ -1,6 +1,6 @@
 # i短剧源 · 漫画与小说
 
-给 i短剧（iDuanJu）用的 idj1 插件订阅，包含漫画源与小说源，含成人内容。
+给 i短剧（iDuanJu）使用的 idj1 订阅，包含漫画、小说、音乐和动漫来源。
 
 ## 订阅地址
 
@@ -16,16 +16,20 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 
 ## 内容
 
-漫画（20）
+漫画（24）
 
-- WEBTOON 繁中：官方公開漫畫；校園、日常、搞笑、奇幻冒險、台灣原創、BL／GL、愛情、劇情八類。只讀公開章節，不繞過付費或 App 專屬限制；封面和正文圖均保留防盜鏈所需請求頭。
+- WEBTOON 繁中 1.0.2：官方公開漫畫；校園、日常、搞笑、奇幻冒險、台灣原創、BL／GL、愛情、劇情八類。只讀公開章節，不繞過付費或 App 專屬限制；封面和正文圖均保留防盜鏈所需請求頭。
+- となりのヤングジャンプ：集英社官方日文漫畫，公開作品与搜索列表，RSS完整目录及明确公开话次图片。
+- 네이버웹툰（韩国）：官方韩文网络漫画，星期分类/搜索，支持公开免费章节浏览，不读取付费话。
+- 少年ジャンプ＋：集英社官方日文漫画，连载/读切/完结目录与搜索；只读取 free_only RSS 中的免费公开话，逐话校验 isPublic。
+- くらげバンチ：新潮社官方日文漫画，四类公开目录与站内搜索；只展示官方免费 RSS 中的章节，并逐话校验公开状态。
 
 - 18comic 禁漫 · 绅士漫画 · Manga18fx · E-Hentai · nhentai
 - Danbooru · Gelbooru · yande.re · NudeCosplay · CosplayTele
 - 包子漫画 · Komikindo（含百合 Yuri 分类） · 墨恋漫画
 - 百合会漫画（中文百合漫画）、Dynasty Reader（英文百合漫画）、MangaKatana·百合、MangaBuddy·百合（英文百合分类）、动漫啦漫画（中文，含百合）、MangaRead·百合（英文 Shoujo Ai）
 
-小说（15）
+小说（16）
 
 - 中文成人文学·长篇：book.xbookcn.net，热门/全部/都市/穿越/言情/黑暗/通俗七类书库，书名检索，章节按页续拉
 - 中文成人文学·短篇：blog.xbookcn.net，精选与三十余个题材分类，站内搜索
@@ -41,7 +45,8 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 - 蚂蚁文学：中文全本小说（玄幻/武侠/都市/历史/科幻/言情等 13 个分类），完整目录与正文
 - 千千小说网：中文全本小说（玄幻/修真/都市/历史/网游/科幻/恐怖/其他 8 类），完整目录与正文
 - 黃金屋中文：繁中全本小说，11 个频道分类，完整目录与正文（站点无搜索）
-- 25中文网：6 大分类（玄幻/武侠/都市/历史/推理/网游）、封面、完整目录与正文；搜索端点当前异常，已停用搜索，避免将热门推荐误作结果。
+- 25中文网：6 大分类（玄幻/武侠/都市/历史/推理/网游）、封面、完整目录与分章正文；搜索端点经站点重定向后返回 HTTP 500，已移除搜索能力。
+- Solispia 日本小说：日文原创 UGC，恋愛/幻想/ミステリー/ライトノベル/SF 分类；实测关键词搜索、作品详情、107话公开免费目录及首尾正文。
 
 ## 动漫（3）
 
@@ -53,8 +58,13 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 
 采集站单独拆成订阅，只保留普通向接口；成人向单独一份，需在「片源管理」开启成人内容后导入使用：
 
-- `cms-1.json`、`cms-2.json`：普通向苹果 CMS 接口（含动漫分类）
-- `cms-adult.json`：成人动漫接口
+- `cms-1.json`、`cms-2.json`、`cms-3.json`：普通向苹果 CMS 接口（含动漫分类）
+- `cms-adult.json`：成人内容采集接口
+
+## 第三方订阅镜像
+
+- 在 [my-name-is-alan/idj-plugins 订阅副本](https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/idj-plugins/subscription.json)保留上游 67 条插件目录记录，其中 58 条标记为成人内容；为保证可用性，manifest 链接仍指向上游静态包地址，不会伪装成 VqssLs 本地包。
+- 更新副本可运行 `python3 tools/sync-idj-plugin-mirror.py`；脚本会保存上游原始快照、生成链接完整的副本，并逐个核验订阅列出的 67 个插件包 ID。
 
 ## 音乐（5）
 
