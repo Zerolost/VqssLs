@@ -63,8 +63,8 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 
 ## 第三方订阅镜像
 
-- 在 [my-name-is-alan/idj-plugins 订阅副本](https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/idj-plugins/subscription.json)保留上游 67 条插件目录记录，其中 58 条标记为成人内容；为保证可用性，manifest 链接仍指向上游静态包地址，不会伪装成 VqssLs 本地包。
-- 更新副本可运行 `python3 tools/sync-idj-plugin-mirror.py`；脚本会保存上游原始快照、生成链接完整的副本，并逐个核验订阅列出的 67 个插件包 ID。
+- 在 [my-name-is-alan/idj-plugins 订阅副本](https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/idj-plugins/subscription.json)保留上游 67 条插件目录记录，其中 58 条标记为成人内容；manifest 链接仍指向上游静态包地址，本目录复制的是订阅清单，不会伪装成包体镜像。
+- 维护任务会在 Minis 运行期间每 30 分钟刷新上游清单，并逐个验证 67 个插件包 URL 与 manifest ID；任何校验失败都保留上一份成功副本，不发布半成品。
 
 ## 音乐（5）
 
