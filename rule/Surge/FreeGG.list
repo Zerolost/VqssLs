@@ -1,0 +1,14 @@
+# ============ FreeGG（New API 网关） ============
+# 主站：sign-in / console / pricing 都在同一后缀下
+DOMAIN-SUFFIX,freegg.app
+
+# ============ 支付 ============
+# Stripe 收单
+DOMAIN-SUFFIX,stripe.com
+
+# ============ 人机验证 ============
+DOMAIN,challenges.cloudflare.com
+
+# ============ 可选 ============
+# DOMAIN-SUFFIX,github.com             # GitHub 登录
+# 站点全在 Cloudflare，出口 IP 共用，不做 IP 收录
