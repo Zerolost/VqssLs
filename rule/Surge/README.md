@@ -40,7 +40,7 @@ RULE-SET,https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Surge/VqssL
 
 | 文件 | 规则数 | 用途 |
 | --- | --- | --- |
-| `OpenMinds.list` | 12 | OpenMinds 公益站：网关 + 支付 + 腾讯/CF 验证码 |
+| `OpenMinds.list` | 9 | OpenMinds 公益站：网关 + 支付 + 腾讯/CF 验证码 |
 | `FreeGG.list` | 3 | FreeGG（New API 网关）+ Stripe + CF 验证 |
 | `Hiyo.list` | 8 | Hiyo：Codex API 站（公益站/订阅站/接口）+ 支付与登录依赖 |
 | `YFYIDC.list` | 13 | 易付云：yfyidc.cn 全家桶 + 登录支付依赖 + 自有 IP |
