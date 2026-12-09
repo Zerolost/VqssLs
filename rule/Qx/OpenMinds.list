@@ -1,0 +1,10 @@
+# OpenMinds 公益站 · 由 Surge 规则集转换，策略默认 proxy
+host-suffix, openminds.one, proxy
+host-suffix, airwallex.com, proxy
+host-suffix, stripe.com, proxy
+host, challenges.cloudflare.com, proxy
+host-suffix, captcha.qcloud.com, proxy
+host-suffix, captcha.gtimg.com, proxy
+host-suffix, tycaptcha.com, proxy
+host, cloudcache.tencentcs.com, proxy
+host, rce.tencentrio.com, proxy
