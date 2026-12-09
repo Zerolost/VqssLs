@@ -1,0 +1,4 @@
+# FreeGG · 由 Surge 规则集转换，策略默认 proxy
+host-suffix, freegg.app, proxy
+host-suffix, stripe.com, proxy
+host, challenges.cloudflare.com, proxy
