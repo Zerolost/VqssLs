@@ -1,0 +1,25 @@
+# ============ OpenMinds 公益站（AI API 网关） ============
+# 主站：www / home / console 都在同一后缀下
+DOMAIN-SUFFIX,openminds.one
+
+# ============ 支付 ============
+# Airwallex 收单 + Stripe（CSP 里放行的就这两家）
+DOMAIN-SUFFIX,airwallex.com
+DOMAIN-SUFFIX,stripe.com
+
+# ============ 人机验证 ============
+# Cloudflare Turnstile
+DOMAIN,challenges.cloudflare.com
+# 腾讯防水墙（登录/注册验证码）
+DOMAIN-SUFFIX,captcha.qcloud.com
+DOMAIN-SUFFIX,captcha.gtimg.com
+DOMAIN-SUFFIX,tycaptcha.com
+DOMAIN,cloudcache.tencentcs.com
+DOMAIN,rce.tencentrio.com
+
+# ============ 可选 ============
+# DOMAIN-SUFFIX,github.com             # GitHub 登录
+# DOMAIN-SUFFIX,fonts.googleapis.com   # Google 字体
+# DOMAIN-SUFFIX,fonts.gstatic.com
+# DOMAIN-SUFFIX,alicdn.com             # 静态资源 CDN
+# 站点全在 Cloudflare，出口 IP 共用，不做 IP 收录
