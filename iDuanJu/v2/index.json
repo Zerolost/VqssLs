@@ -146,6 +146,15 @@
       "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/mangaread.idjplugin"
     },
     {
+      "id": "com.zerolost.idj.novel.munpia",
+      "name": "Munpia 免费连载（登录章）",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": false,
+      "description": "Munpia 官方免费一般连载；免费章目录公开，第6章起按官方政策需登录。仅非成人标记作品和免费章节，不绕过付费。",
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/munpia.idjplugin"
+    },
+    {
       "id": "com.iduanju.hp.nhentai",
       "name": "nhentai",
       "version": "1.0.0",

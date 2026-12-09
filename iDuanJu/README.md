@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 - 包子漫画 · Komikindo（含百合 Yuri 分类） · 墨恋漫画
 - 百合会漫画（中文百合漫画）、Dynasty Reader（英文百合漫画）、MangaKatana·百合、MangaBuddy·百合（英文百合分类）、动漫啦漫画（中文，含百合）、MangaRead·百合（英文 Shoujo Ai）
 
-小说（16）
+小说（17）
 
 - 中文成人文学·长篇：book.xbookcn.net，热门/全部/都市/穿越/言情/黑暗/通俗七类书库，书名检索，章节按页续拉
 - 中文成人文学·短篇：blog.xbookcn.net，精选与三十余个题材分类，站内搜索
@@ -46,7 +46,7 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 - 千千小说网：中文全本小说（玄幻/修真/都市/历史/网游/科幻/恐怖/其他 8 类），完整目录与正文
 - 黃金屋中文：繁中全本小说，11 个频道分类，完整目录与正文（站点无搜索）
 - 25中文网：6 大分类（玄幻/武侠/都市/历史/推理/网游）、封面、完整目录与分章正文；搜索端点经站点重定向后返回 HTTP 500，已移除搜索能力。
-- Solispia 日本小说：日文原创 UGC，恋愛/幻想/ミステリー/ライトノベル/SF 分类；实测关键词搜索、作品详情、107话公开免费目录及首尾正文。
+- Munpia 免费连载：官方免费一般小说，公开目录分页；第6章起按官方政策要求登录，使用 App 内登录会话。插件只显示明确免费、非成人章节；登录后的受限章正文尚未用认证会话验证，未提供付费/VIP内容。
 
 ## 动漫（3）
 
@@ -63,9 +63,9 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 
 ## 第三方订阅镜像
 
-- 在 [my-name-is-alan/idj-plugins 订阅副本](https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/idj-plugins/subscription.json)保留上游 67 条插件目录记录，其中 58 条标记为成人内容；manifest 链接仍指向上游静态包地址，本目录复制的是订阅清单，不会伪装成包体镜像。
+- 在 [my-name-is-alan/idj-plugins 订阅副本](https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/idj-plugins/subscription.json)保留上游 68 条插件目录记录，其中 59 条标记为成人内容；manifest 链接仍指向上游静态包地址，本目录复制的是订阅清单，不会伪装成包体镜像。
 - `subscription.source.json` 是下载到的上游原始字节副本；`subscription.json` 是把相对包路径改成上游绝对URL、可从 VqssLs 导入的副本。
-- 维护任务每轮都会刷新清单并逐个验证 67 个插件包 URL 与 manifest ID；任何校验失败都保留上一份成功副本，不发布半成品。
+- 维护任务每轮都会刷新清单并逐个验证 68 个插件包 URL 与 manifest ID；任何校验失败都保留上一份成功副本，不发布半成品。
 
 ## 音乐（5）
 
@@ -77,6 +77,6 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 
 ## 说明
 
-- 插件均为单文件 idj1 脚本，只申请各自站点域名，不含账号、支付或绕过付费的逻辑；付费章节按站点权限显示，不做破解。
+- 插件均为单文件 idj1 脚本；支持普通登录的来源由 App 内登录流程管理会话，不存储密码。付费章节按站点权限显示，不做付费绕过。
 - 漫画类插件整理自 [my-name-is-alan/idj-plugins](https://github.com/my-name-is-alan/idj-plugins)（GPL-3.0），并改为从本仓库更新；其余插件为本仓库自写。
 - 内容版权归原站点与权利人所有，仅供个人学习与技术研究使用。
