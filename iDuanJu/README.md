@@ -61,11 +61,11 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 - `cms-1.json`、`cms-2.json`、`cms-3.json`：普通向苹果 CMS 接口（含动漫分类）
 - `cms-adult.json`：成人内容采集接口
 
-## 第三方订阅镜像
+## 自维护成人扩展订阅
 
-- 在 [my-name-is-alan/idj-plugins 订阅副本](https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/idj-plugins/subscription.json)保留上游 68 条插件目录记录，其中 59 条标记为成人内容；manifest 链接仍指向上游静态包地址，本目录复制的是订阅清单，不会伪装成包体镜像。
-- `subscription.source.json` 是下载到的上游原始字节副本；`subscription.json` 是把相对包路径改成上游绝对URL、可从 VqssLs 导入的副本。
-- 维护任务每轮都会刷新清单并逐个验证 68 个插件包 URL 与 manifest ID；任何校验失败都保留上一份成功副本，不发布半成品。
+- 在 [自维护订阅副本](https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/idj-plugins/subscription.json)中保留上游目录，并合并经审验的本地扩展条目；本地扩展清单为 `third-party/idj-plugins/subscription.custom.json`。扩展包必须标记 adult，并与包内 manifest 一致。
+- `subscription.source.json` 是上游订阅原始字节快照；`subscription.custom.json` 是本地自维护扩展清单的备份；`subscription.json` 是把上游相对包路径规范为绝对地址并合并本地扩展后的可导入副本。上游包体仍托管在原站，VqssLS只托管订阅和本项目自建包。
+- 每轮刷新会校验全部上游和自维护扩展包的 URL、插件 ID 与成人标记；校验失败时保留上一份成功副本，不发布半成品。
 
 ## 音乐（5）
 
