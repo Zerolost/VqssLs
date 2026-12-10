@@ -146,6 +146,15 @@
       "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/mangaread.idjplugin"
     },
     {
+      "id": "com.zerolost.idj.novel.monogatary",
+      "name": "monogatary.com 日本小说",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": false,
+      "description": "monogatary.com（株式会社ソニー・ミュージックエンタテインメント运营的日语投稿小说平台）：官方人气榜、小说分类与站内搜索，完整章节目录与正文匿名免费阅读；排除 R-15 自标作品、官方账号作品及随笔、诗歌、企划书等非小说分类。",
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/novels/monogatary.idjplugin"
+    },
+    {
       "id": "com.zerolost.idj.novel.munpia",
       "name": "Munpia 免费连载（登录章）",
       "version": "1.0.0",
