@@ -1,4 +1,12 @@
-# FreeGG · 由 Surge 规则集转换，策略默认 proxy
+# FreeGG · 由 rule/convert.py 从 Surge 规则集转换，策略默认 proxy
+# ============ FreeGG（New API 网关） ============
+# 主站：sign-in / console / pricing 都在同一后缀下
 host-suffix, freegg.app, proxy
+# ============ 支付 ============
+# Stripe 收单
 host-suffix, stripe.com, proxy
+# ============ 人机验证 ============
 host, challenges.cloudflare.com, proxy
+# ============ 可选 ============
+# DOMAIN-SUFFIX,github.com             # GitHub 登录
+# 站点全在 Cloudflare，出口 IP 共用，不做 IP 收录

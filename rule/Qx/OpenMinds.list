@@ -1,10 +1,23 @@
-# OpenMinds 公益站 · 由 Surge 规则集转换，策略默认 proxy
+# OpenMinds · 由 rule/convert.py 从 Surge 规则集转换，策略默认 proxy
+# ============ OpenMinds 公益站（AI API 网关） ============
+# 主站：www / home / console 都在同一后缀下
 host-suffix, openminds.one, proxy
+# ============ 支付 ============
+# Airwallex 收单 + Stripe（CSP 里放行的就这两家）
 host-suffix, airwallex.com, proxy
 host-suffix, stripe.com, proxy
+# ============ 人机验证 ============
+# Cloudflare Turnstile
 host, challenges.cloudflare.com, proxy
+# 腾讯防水墙（登录/注册验证码）
 host-suffix, captcha.qcloud.com, proxy
 host-suffix, captcha.gtimg.com, proxy
 host-suffix, tycaptcha.com, proxy
 host, cloudcache.tencentcs.com, proxy
 host, rce.tencentrio.com, proxy
+# ============ 可选 ============
+# DOMAIN-SUFFIX,github.com             # GitHub 登录
+# DOMAIN-SUFFIX,fonts.googleapis.com   # Google 字体
+# DOMAIN-SUFFIX,fonts.gstatic.com
+# DOMAIN-SUFFIX,alicdn.com             # 静态资源 CDN
+# 站点全在 Cloudflare，出口 IP 共用，不做 IP 收录
