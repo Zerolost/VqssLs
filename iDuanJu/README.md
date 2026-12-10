@@ -16,13 +16,14 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/index.json
 
 ## 内容
 
-漫画（24）
+漫画（25）
 
 - WEBTOON 繁中 1.0.2：官方公開漫畫；校園、日常、搞笑、奇幻冒險、台灣原創、BL／GL、愛情、劇情八類。只讀公開章節，不繞過付費或 App 專屬限制；封面和正文圖均保留防盜鏈所需請求頭。
 - となりのヤングジャンプ：集英社官方日文漫畫，公開作品与搜索列表，RSS完整目录及明确公开话次图片。
 - 네이버웹툰（韩国）：官方韩文网络漫画，星期分类/搜索，支持公开免费章节浏览，不读取付费话。
 - 少年ジャンプ＋：集英社官方日文漫画，连载/读切/完结目录与搜索；只读取 free_only RSS 中的免费公开话，逐话校验 isPublic。
 - くらげバンチ：新潮社官方日文漫画，四类公开目录与站内搜索；只展示官方免费 RSS 中的章节，并逐话校验公开状态。
+- マグコミ：マッグガーデン官方日文漫画，连载/完结/读切目录与站内搜索；只展示官方免费 RSS 中的章节，并逐话校验 isPublic 公开标记。
 
 - 18comic 禁漫 · 绅士漫画 · Manga18fx · E-Hentai · nhentai
 - Danbooru · Gelbooru · yande.re · NudeCosplay · CosplayTele

@@ -245,6 +245,15 @@
       "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/tonarinoyj.idjplugin"
     },
     {
+      "id": "com.zerolost.idj.comic.magcomi",
+      "name": "マグコミ（日本語）",
+      "version": "1.0.0",
+      "type": "comic",
+      "adult": false,
+      "description": "マッグガーデン公式のマグコミ。日本語作品を一覧・検索し、無料公開RSSに載っている話だけを話数順で表示します。各話のisPublicフラグがtrueの場合だけページ画像を読み込みます。",
+      "manifest": "https://raw.githubusercontent.com/Zerolost/VqssLs/main/iDuanJu/comics/magcomi.idjplugin"
+    },
+    {
       "id": "com.zerolost.idj.novel.bkneng",
       "name": "不可能的世界",
       "version": "1.0.2",
