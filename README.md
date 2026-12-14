@@ -28,6 +28,7 @@
 | `LSP` | 210 | 紳士漫畫、喜漫、18漫画、HAnime、JMComic、Pica 六站群 | `PROXY` |
 | `Exhentai` | 23 | E-Hentai / ExHentai 生态：画廊、论坛、Wiki、图片 CDN、上传服、H@H | `PROXY` |
 | `Muse` | 3 | Muse（Meta AI 助手）：muse.ai 主站与 Meta 边缘节点 | `PROXY` |
+| `Meta` | 56 | Facebook / Instagram / Threads / Messenger / WhatsApp / Meta AI / Quest 等，含 ASN 兜底 | `PROXY` |
 | `Simular` | 9 | Simular box 云端桌面与 MCP 端点 | `PROXY` |
 
 <details>
@@ -40,6 +41,7 @@ RULE-SET,https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Surge/API.l
 RULE-SET,https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Surge/LSP.list,PROXY
 RULE-SET,https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Surge/Exhentai.list,PROXY
 RULE-SET,https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Surge/Simular.list,PROXY
+RULE-SET,https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Surge/Meta.list,PROXY
 ```
 </details>
 
@@ -55,6 +57,7 @@ RULE-SET,https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Loon/API.ls
 RULE-SET,https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Loon/LSP.lsr,Proxy
 RULE-SET,https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Loon/Exhentai.lsr,Proxy
 RULE-SET,https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Loon/Simular.lsr,Proxy
+RULE-SET,https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Loon/Meta.lsr,Proxy
 ```
 </details>
 
@@ -70,8 +73,11 @@ https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Qx/API.list, tag=API
 https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Qx/LSP.list, tag=站点群, force-policy=proxy, enabled=true
 https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Qx/Exhentai.list, tag=ExHentai, force-policy=proxy, enabled=true
 https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Qx/Simular.list, tag=Simular, force-policy=proxy, enabled=true
+https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Qx/Meta.list, tag=Meta, force-policy=proxy, enabled=true
 ```
 </details>
+
+Meta 全家桶的覆盖范围、策略顺序和通话限制见 [使用说明](rule/Meta.md)。
 
 各客户端目录另有说明：[`rule/Surge`](rule/Surge/README.md) · [`rule/Loon`](rule/Loon/README.md) · [`rule/Qx`](rule/Qx/README.md)
 

@@ -1,0 +1,76 @@
+# Meta / Facebook 全家桶规则集
+# ============ Facebook 与公共基础设施 ============
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fb.me
+DOMAIN-SUFFIX,fb.watch
+DOMAIN-SUFFIX,fb.gg
+DOMAIN-SUFFIX,fb.audio
+DOMAIN-SUFFIX,fbcdn.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,fbsbx.net
+DOMAIN-SUFFIX,tfbnw.net
+DOMAIN-SUFFIX,fbpigeon.com
+DOMAIN-SUFFIX,facebookmail.com
+DOMAIN,fbcdn-a.akamaihd.net
+
+# ============ Meta、Meta AI、Muse 与 Llama ============
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,llama.com
+
+# ============ Instagram ============
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,instagr.am
+DOMAIN-SUFFIX,ig.me
+DOMAIN-SUFFIX,igsonar.com
+
+# ============ Threads ============
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,threads.net
+
+# ============ Messenger ============
+DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,m.me
+DOMAIN-SUFFIX,msngr.com
+
+# ============ WhatsApp ============
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.net
+DOMAIN-SUFFIX,wa.me
+DOMAIN-SUFFIX,wl.co
+DOMAIN-SUFFIX,whatsapp.biz
+DOMAIN-SUFFIX,whatsapp.org
+DOMAIN-SUFFIX,whatsappbrand.com
+
+# ============ Meta Quest 与设备服务 ============
+DOMAIN-SUFFIX,facebook-hardware.com
+DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,oculuscdn.com
+DOMAIN-SUFFIX,oculusvr.com
+DOMAIN-SUFFIX,ocul.us
+DOMAIN-SUFFIX,oculusforbusiness.com
+
+# ============ Meta Business、辅助端点与历史服务 ============
+DOMAIN-SUFFIX,conversionsapigateway.com
+DOMAIN-SUFFIX,amp-endpoint2.com
+DOMAIN-SUFFIX,amp-endpoint3.com
+DOMAIN-SUFFIX,carriersignal.info
+DOMAIN-SUFFIX,workplace.com
+DOMAIN-SUFFIX,workplace.tools
+DOMAIN-SUFFIX,work.me
+
+# ============ Meta 广告端点 ============
+DOMAIN-SUFFIX,atdmt.com
+DOMAIN-SUFFIX,atlassolutions.com
+
+# ============ Meta 网络 ASN 兜底 ============
+IP-ASN,32934,no-resolve
+IP-ASN,63293,no-resolve
+IP-ASN,11917,no-resolve

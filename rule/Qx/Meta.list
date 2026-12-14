@@ -1,0 +1,68 @@
+# Meta · 由 rule/convert.py 从 Surge 规则集转换，策略默认 proxy
+# Meta / Facebook 全家桶规则集
+# ============ Facebook 与公共基础设施 ============
+host-suffix, facebook.com, proxy
+host-suffix, facebook.net, proxy
+host-suffix, fb.com, proxy
+host-suffix, fb.me, proxy
+host-suffix, fb.watch, proxy
+host-suffix, fb.gg, proxy
+host-suffix, fb.audio, proxy
+host-suffix, fbcdn.com, proxy
+host-suffix, fbcdn.net, proxy
+host-suffix, fbsbx.com, proxy
+host-suffix, fbsbx.net, proxy
+host-suffix, tfbnw.net, proxy
+host-suffix, fbpigeon.com, proxy
+host-suffix, facebookmail.com, proxy
+host, fbcdn-a.akamaihd.net, proxy
+# ============ Meta、Meta AI、Muse 与 Llama ============
+host-suffix, meta.com, proxy
+host-suffix, meta.ai, proxy
+host-suffix, metaaiusercontent.com, proxy
+host-suffix, metaaivm.com, proxy
+host-suffix, muse.ai, proxy
+host-suffix, llama.com, proxy
+# ============ Instagram ============
+host-suffix, instagram.com, proxy
+host-suffix, cdninstagram.com, proxy
+host-suffix, instagr.am, proxy
+host-suffix, ig.me, proxy
+host-suffix, igsonar.com, proxy
+# ============ Threads ============
+host-suffix, threads.com, proxy
+host-suffix, threads.net, proxy
+# ============ Messenger ============
+host-suffix, messenger.com, proxy
+host-suffix, m.me, proxy
+host-suffix, msngr.com, proxy
+# ============ WhatsApp ============
+host-suffix, whatsapp.com, proxy
+host-suffix, whatsapp.net, proxy
+host-suffix, wa.me, proxy
+host-suffix, wl.co, proxy
+host-suffix, whatsapp.biz, proxy
+host-suffix, whatsapp.org, proxy
+host-suffix, whatsappbrand.com, proxy
+# ============ Meta Quest 与设备服务 ============
+host-suffix, facebook-hardware.com, proxy
+host-suffix, oculus.com, proxy
+host-suffix, oculuscdn.com, proxy
+host-suffix, oculusvr.com, proxy
+host-suffix, ocul.us, proxy
+host-suffix, oculusforbusiness.com, proxy
+# ============ Meta Business、辅助端点与历史服务 ============
+host-suffix, conversionsapigateway.com, proxy
+host-suffix, amp-endpoint2.com, proxy
+host-suffix, amp-endpoint3.com, proxy
+host-suffix, carriersignal.info, proxy
+host-suffix, workplace.com, proxy
+host-suffix, workplace.tools, proxy
+host-suffix, work.me, proxy
+# ============ Meta 广告端点 ============
+host-suffix, atdmt.com, proxy
+host-suffix, atlassolutions.com, proxy
+# ============ Meta 网络 ASN 兜底 ============
+ip-asn, 32934, proxy, no-resolve
+ip-asn, 63293, proxy, no-resolve
+ip-asn, 11917, proxy, no-resolve

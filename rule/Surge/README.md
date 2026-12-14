@@ -40,6 +40,7 @@ RULE-SET,https://raw.githubusercontent.com/Zerolost/VqssLs/main/rule/Surge/VqssL
 
 | 文件 | 规则数 | 用途 |
 | --- | --- | --- |
+| `Meta.list` | 56 | Meta 全家桶：53 条域名规则 + 3 条 ASN 兜底；[使用说明](../Meta.md) |
 | `OpenMinds.list` | 9 | OpenMinds 公益站：网关 + 支付 + 腾讯/CF 验证码 |
 | `FreeGG.list` | 3 | FreeGG（New API 网关）+ Stripe + CF 验证 |
 | `Hiyo.list` | 8 | Hiyo：Codex API 站（公益站/订阅站/接口）+ 支付与登录依赖 |
