@@ -72,6 +72,9 @@ DOMAIN-SUFFIX,aisaasgo.org
 DOMAIN-SUFFIX,aishop.homes
 DOMAIN-SUFFIX,aitokey.top
 DOMAIN-SUFFIX,aivoza.com
+DOMAIN-SUFFIX,aiw520.com
+DOMAIN-SUFFIX,aiwkapi.com
+DOMAIN-SUFFIX,aixim.cc
 DOMAIN-SUFFIX,aixyushi.com
 DOMAIN-SUFFIX,aiyiwei.vip
 DOMAIN-SUFFIX,aiyunrouter.com
@@ -81,6 +84,7 @@ DOMAIN-SUFFIX,aliapi.cn
 DOMAIN-SUFFIX,alsl.xyz
 DOMAIN-SUFFIX,anpin.ai
 DOMAIN-SUFFIX,anticode.cn
+DOMAIN-SUFFIX,antirefusal.com
 DOMAIN-SUFFIX,anyaigc.ai
 DOMAIN-SUFFIX,anyaigc.com
 DOMAIN-SUFFIX,anyroute.com
@@ -129,6 +133,7 @@ DOMAIN-SUFFIX,boombit.online
 DOMAIN-SUFFIX,brocod.ing
 DOMAIN-SUFFIX,buddycode.cloud
 DOMAIN-SUFFIX,budsin.dev
+DOMAIN-SUFFIX,bullmodel.com
 DOMAIN-SUFFIX,burn.hair
 DOMAIN-SUFFIX,buytoken.work
 DOMAIN-SUFFIX,bybing.cc
@@ -144,6 +149,7 @@ DOMAIN-SUFFIX,ccgoai.club
 DOMAIN-SUFFIX,cctk.ai
 DOMAIN-SUFFIX,cctq.ai
 DOMAIN-SUFFIX,ccwu.cc
+DOMAIN-SUFFIX,cdkapi.com
 DOMAIN-SUFFIX,centos.hk
 DOMAIN-SUFFIX,chaiai.cc
 DOMAIN-SUFFIX,chain888.vip
@@ -172,6 +178,7 @@ DOMAIN-SUFFIX,cocoapi.top
 DOMAIN-SUFFIX,code-cli.site
 DOMAIN-SUFFIX,code-relay.com
 DOMAIN-SUFFIX,code0.ai
+DOMAIN-SUFFIX,codebloom.club
 DOMAIN-SUFFIX,codeflare.cc
 DOMAIN-SUFFIX,codekey.ai
 DOMAIN-SUFFIX,codeproxy.dev
@@ -195,6 +202,7 @@ DOMAIN-SUFFIX,daaiapi.com
 DOMAIN-SUFFIX,daoyivip.com
 DOMAIN-SUFFIX,dasuapi.com
 DOMAIN-SUFFIX,datasea.fun
+DOMAIN-SUFFIX,datuchui.com
 DOMAIN-SUFFIX,dawclaudecode.com
 DOMAIN-SUFFIX,dawcode.com
 DOMAIN-SUFFIX,dayway.site
@@ -298,6 +306,7 @@ DOMAIN-SUFFIX,hohocode.ai
 DOMAIN-SUFFIX,holdai.top
 DOMAIN-SUFFIX,honglin.asia
 DOMAIN-SUFFIX,hongmacc.com
+DOMAIN-SUFFIX,hooxi.co
 DOMAIN-SUFFIX,huaibao.top
 DOMAIN-SUFFIX,huanling.icu
 DOMAIN-SUFFIX,hubcore.cn
@@ -322,6 +331,7 @@ DOMAIN-SUFFIX,jbbtoken.cn
 DOMAIN-SUFFIX,jcode.cc
 DOMAIN-SUFFIX,jeniya.cn
 DOMAIN-SUFFIX,jianzhile.vip
+DOMAIN-SUFFIX,jieapi.cn
 DOMAIN-SUFFIX,jiekou.ai
 DOMAIN-SUFFIX,jiji.cc
 DOMAIN-SUFFIX,jinitaimei.space
@@ -434,6 +444,7 @@ DOMAIN-SUFFIX,nexahub.one
 DOMAIN-SUFFIX,nexarelay.com
 DOMAIN-SUFFIX,nexfaro.com
 DOMAIN-SUFFIX,nexotoken.net
+DOMAIN-SUFFIX,nexrel.top
 DOMAIN-SUFFIX,nextpro.top
 DOMAIN-SUFFIX,nftai.fun
 DOMAIN-SUFFIX,niccom.com.cn
@@ -465,6 +476,7 @@ DOMAIN-SUFFIX,openmodel.ai
 DOMAIN-SUFFIX,openox.tech
 DOMAIN-SUFFIX,openqi.sbs
 DOMAIN-SUFFIX,openqiao.com
+DOMAIN-SUFFIX,opens.chat
 DOMAIN-SUFFIX,oranexa.top
 DOMAIN-SUFFIX,orange30.top
 DOMAIN-SUFFIX,orbiorbi.com
@@ -472,10 +484,12 @@ DOMAIN-SUFFIX,origincoder.com
 DOMAIN-SUFFIX,otterl.com
 DOMAIN-SUFFIX,packyapi.ai
 DOMAIN-SUFFIX,packyapi.com
+DOMAIN-SUFFIX,packyapi.net
 DOMAIN-SUFFIX,paintbot.top
 DOMAIN-SUFFIX,passion8.cc
 DOMAIN-SUFFIX,pateway.ai
 DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,pickleportapi.com
 DOMAIN-SUFFIX,pingcode.ai
 DOMAIN-SUFFIX,poixe.com
 DOMAIN-SUFFIX,poloapi.com
@@ -511,10 +525,14 @@ DOMAIN-SUFFIX,satuoapi.online
 DOMAIN-SUFFIX,savebill.store
 DOMAIN-SUFFIX,seede.ai
 DOMAIN-SUFFIX,selart.cc
+DOMAIN-SUFFIX,sendapi.top
 DOMAIN-SUFFIX,serainetwork.com
 DOMAIN-SUFFIX,sevnx.com
+DOMAIN-SUFFIX,sglbl.cn
 DOMAIN-SUFFIX,sharellm.net
 DOMAIN-SUFFIX,shengsuanyun.com
+DOMAIN-SUFFIX,shenqivip.com
+DOMAIN-SUFFIX,shineo.app
 DOMAIN-SUFFIX,shiyunapi.com
 DOMAIN-SUFFIX,shufulei.net
 DOMAIN-SUFFIX,shushutoken.com
@@ -551,6 +569,7 @@ DOMAIN-SUFFIX,sylu.cc
 DOMAIN-SUFFIX,t8api.com
 DOMAIN-SUFFIX,tailwindcss.com
 DOMAIN-SUFFIX,tangguo.xin
+DOMAIN-SUFFIX,tasksetly.com
 DOMAIN-SUFFIX,taufran.com
 DOMAIN-SUFFIX,tbtk.asia
 DOMAIN-SUFFIX,teaai.cc
@@ -572,12 +591,14 @@ DOMAIN-SUFFIX,token2u.ai
 DOMAIN-SUFFIX,token8341.com
 DOMAIN-SUFFIX,tokenbay.com
 DOMAIN-SUFFIX,tokendos.com
+DOMAIN-SUFFIX,tokenduo.cn
 DOMAIN-SUFFIX,tokeness.ai
 DOMAIN-SUFFIX,tokeness.io
 DOMAIN-SUFFIX,tokeneum.ai
 DOMAIN-SUFFIX,tokengame.net
 DOMAIN-SUFFIX,tokengood.net
 DOMAIN-SUFFIX,tokenmetro.com
+DOMAIN-SUFFIX,tokenpilot.site
 DOMAIN-SUFFIX,tokenplayer.cn
 DOMAIN-SUFFIX,tokenrhythm.studio
 DOMAIN-SUFFIX,tokenriver.cn
@@ -599,6 +620,7 @@ DOMAIN-SUFFIX,ultrarouter.org
 DOMAIN-SUFFIX,umami.is
 DOMAIN-SUFFIX,uniprep.world
 DOMAIN-SUFFIX,unity2.ai
+DOMAIN-SUFFIX,unodetech.xyz
 DOMAIN-SUFFIX,uocode.com
 DOMAIN-SUFFIX,uselunora.com
 DOMAIN-SUFFIX,uu6.top
@@ -609,8 +631,10 @@ DOMAIN-SUFFIX,vectorengine.ai
 DOMAIN-SUFFIX,velamost.com
 DOMAIN-SUFFIX,veridrop.app
 DOMAIN-SUFFIX,vibecodingapi.ai
+DOMAIN-SUFFIX,voidstrap.online
 DOMAIN-SUFFIX,volcengine.com
 DOMAIN-SUFFIX,voltapi.ai
+DOMAIN-SUFFIX,vooqi.xyz
 DOMAIN-SUFFIX,vsllm.cc
 DOMAIN-SUFFIX,vsllm.com
 DOMAIN-SUFFIX,vsoui.com
@@ -628,6 +652,7 @@ DOMAIN-SUFFIX,wellapi.ai
 DOMAIN-SUFFIX,whatai.cc
 DOMAIN-SUFFIX,windsky.cc
 DOMAIN-SUFFIX,wisech.com
+DOMAIN-SUFFIX,wishtoapp.com
 DOMAIN-SUFFIX,wjapi.vip
 DOMAIN-SUFFIX,wkapi.pro
 DOMAIN-SUFFIX,wlai.vip
@@ -646,6 +671,7 @@ DOMAIN-SUFFIX,xfyun.cn
 DOMAIN-SUFFIX,xiaoxuapi.com
 DOMAIN-SUFFIX,xingqiaoapi.cn
 DOMAIN-SUFFIX,xingya.site
+DOMAIN-SUFFIX,xingyi888.com
 DOMAIN-SUFFIX,xinjianya.top
 DOMAIN-SUFFIX,xjai.cc
 DOMAIN-SUFFIX,xtokenmirror.com
@@ -654,6 +680,7 @@ DOMAIN-SUFFIX,xyai2.top
 DOMAIN-SUFFIX,xycai.us
 DOMAIN-SUFFIX,yangwj.me
 DOMAIN-SUFFIX,yes.vg
+DOMAIN-SUFFIX,yibuapi.com
 DOMAIN-SUFFIX,yiluapi.top
 DOMAIN-SUFFIX,yituohub.si
 DOMAIN-SUFFIX,ykh.ai
@@ -668,6 +695,7 @@ DOMAIN-SUFFIX,yunwu.ai
 DOMAIN-SUFFIX,yunzhouapi.com
 DOMAIN-SUFFIX,yunzhuhub.com
 DOMAIN-SUFFIX,yusr.ai
+DOMAIN-SUFFIX,yuveai.com
 DOMAIN-SUFFIX,yzzt.top
 DOMAIN-SUFFIX,z0000api.site
 DOMAIN-SUFFIX,zaotu.vip
@@ -701,6 +729,7 @@ IP-CIDR,103.224.182.208/32,no-resolve
 IP-CIDR,103.86.47.52/32,no-resolve
 IP-CIDR,104.192.225.194/32,no-resolve
 IP-CIDR,104.194.8.233/32,no-resolve
+IP-CIDR,104.224.168.198/32,no-resolve
 IP-CIDR,104.224.169.90/32,no-resolve
 IP-CIDR,104.233.144.146/32,no-resolve
 IP-CIDR,106.75.189.92/32,no-resolve
@@ -720,6 +749,7 @@ IP-CIDR,136.175.177.53/32,no-resolve
 IP-CIDR,139.177.246.232/32,no-resolve
 IP-CIDR,14.215.189.29/32,no-resolve
 IP-CIDR,140.235.98.141/32,no-resolve
+IP-CIDR,142.252.100.96/32,no-resolve
 IP-CIDR,144.34.146.54/32,no-resolve
 IP-CIDR,144.34.148.245/32,no-resolve
 IP-CIDR,144.34.153.251/32,no-resolve
@@ -738,6 +768,7 @@ IP-CIDR,154.37.152.139/32,no-resolve
 IP-CIDR,154.37.220.23/32,no-resolve
 IP-CIDR,154.44.1.204/32,no-resolve
 IP-CIDR,154.44.12.173/32,no-resolve
+IP-CIDR,154.51.41.170/32,no-resolve
 IP-CIDR,154.7.176.34/32,no-resolve
 IP-CIDR,154.84.56.132/32,no-resolve
 IP-CIDR,154.94.237.15/32,no-resolve
@@ -759,9 +790,11 @@ IP-CIDR,185.192.97.72/32,no-resolve
 IP-CIDR,185.197.250.15/32,no-resolve
 IP-CIDR,185.209.228.95/32,no-resolve
 IP-CIDR,185.245.182.239/32,no-resolve
+IP-CIDR,186.244.214.176/32,no-resolve
 IP-CIDR,186.244.214.88/32,no-resolve
 IP-CIDR,191.223.43.164/32,no-resolve
 IP-CIDR,192.220.27.43/32,no-resolve
+IP-CIDR,192.238.186.44/32,no-resolve
 IP-CIDR,192.243.114.181/32,no-resolve
 IP-CIDR,194.147.100.81/32,no-resolve
 IP-CIDR,194.163.164.104/32,no-resolve
@@ -771,6 +804,7 @@ IP-CIDR,199.102.219.38/32,no-resolve
 IP-CIDR,199.180.118.5/32,no-resolve
 IP-CIDR,206.187.222.113/32,no-resolve
 IP-CIDR,206.237.11.108/32,no-resolve
+IP-CIDR,207.32.219.217/32,no-resolve
 IP-CIDR,209.248.57.134/32,no-resolve
 IP-CIDR,211.91.65.227/32,no-resolve
 IP-CIDR,211.93.211.158/32,no-resolve
@@ -807,6 +841,7 @@ IP-CIDR,45.205.20.4/32,no-resolve
 IP-CIDR,45.207.196.141/32,no-resolve
 IP-CIDR,45.207.207.187/32,no-resolve
 IP-CIDR,45.59.186.65/32,no-resolve
+IP-CIDR,45.78.79.247/32,no-resolve
 IP-CIDR,45.88.223.207/32,no-resolve
 IP-CIDR,64.83.2.177/32,no-resolve
 IP-CIDR,64.83.27.22/32,no-resolve

@@ -73,6 +73,9 @@ host-suffix, aisaasgo.org, proxy
 host-suffix, aishop.homes, proxy
 host-suffix, aitokey.top, proxy
 host-suffix, aivoza.com, proxy
+host-suffix, aiw520.com, proxy
+host-suffix, aiwkapi.com, proxy
+host-suffix, aixim.cc, proxy
 host-suffix, aixyushi.com, proxy
 host-suffix, aiyiwei.vip, proxy
 host-suffix, aiyunrouter.com, proxy
@@ -82,6 +85,7 @@ host-suffix, aliapi.cn, proxy
 host-suffix, alsl.xyz, proxy
 host-suffix, anpin.ai, proxy
 host-suffix, anticode.cn, proxy
+host-suffix, antirefusal.com, proxy
 host-suffix, anyaigc.ai, proxy
 host-suffix, anyaigc.com, proxy
 host-suffix, anyroute.com, proxy
@@ -130,6 +134,7 @@ host-suffix, boombit.online, proxy
 host-suffix, brocod.ing, proxy
 host-suffix, buddycode.cloud, proxy
 host-suffix, budsin.dev, proxy
+host-suffix, bullmodel.com, proxy
 host-suffix, burn.hair, proxy
 host-suffix, buytoken.work, proxy
 host-suffix, bybing.cc, proxy
@@ -145,6 +150,7 @@ host-suffix, ccgoai.club, proxy
 host-suffix, cctk.ai, proxy
 host-suffix, cctq.ai, proxy
 host-suffix, ccwu.cc, proxy
+host-suffix, cdkapi.com, proxy
 host-suffix, centos.hk, proxy
 host-suffix, chaiai.cc, proxy
 host-suffix, chain888.vip, proxy
@@ -173,6 +179,7 @@ host-suffix, cocoapi.top, proxy
 host-suffix, code-cli.site, proxy
 host-suffix, code-relay.com, proxy
 host-suffix, code0.ai, proxy
+host-suffix, codebloom.club, proxy
 host-suffix, codeflare.cc, proxy
 host-suffix, codekey.ai, proxy
 host-suffix, codeproxy.dev, proxy
@@ -196,6 +203,7 @@ host-suffix, daaiapi.com, proxy
 host-suffix, daoyivip.com, proxy
 host-suffix, dasuapi.com, proxy
 host-suffix, datasea.fun, proxy
+host-suffix, datuchui.com, proxy
 host-suffix, dawclaudecode.com, proxy
 host-suffix, dawcode.com, proxy
 host-suffix, dayway.site, proxy
@@ -299,6 +307,7 @@ host-suffix, hohocode.ai, proxy
 host-suffix, holdai.top, proxy
 host-suffix, honglin.asia, proxy
 host-suffix, hongmacc.com, proxy
+host-suffix, hooxi.co, proxy
 host-suffix, huaibao.top, proxy
 host-suffix, huanling.icu, proxy
 host-suffix, hubcore.cn, proxy
@@ -323,6 +332,7 @@ host-suffix, jbbtoken.cn, proxy
 host-suffix, jcode.cc, proxy
 host-suffix, jeniya.cn, proxy
 host-suffix, jianzhile.vip, proxy
+host-suffix, jieapi.cn, proxy
 host-suffix, jiekou.ai, proxy
 host-suffix, jiji.cc, proxy
 host-suffix, jinitaimei.space, proxy
@@ -435,6 +445,7 @@ host-suffix, nexahub.one, proxy
 host-suffix, nexarelay.com, proxy
 host-suffix, nexfaro.com, proxy
 host-suffix, nexotoken.net, proxy
+host-suffix, nexrel.top, proxy
 host-suffix, nextpro.top, proxy
 host-suffix, nftai.fun, proxy
 host-suffix, niccom.com.cn, proxy
@@ -466,6 +477,7 @@ host-suffix, openmodel.ai, proxy
 host-suffix, openox.tech, proxy
 host-suffix, openqi.sbs, proxy
 host-suffix, openqiao.com, proxy
+host-suffix, opens.chat, proxy
 host-suffix, oranexa.top, proxy
 host-suffix, orange30.top, proxy
 host-suffix, orbiorbi.com, proxy
@@ -473,10 +485,12 @@ host-suffix, origincoder.com, proxy
 host-suffix, otterl.com, proxy
 host-suffix, packyapi.ai, proxy
 host-suffix, packyapi.com, proxy
+host-suffix, packyapi.net, proxy
 host-suffix, paintbot.top, proxy
 host-suffix, passion8.cc, proxy
 host-suffix, pateway.ai, proxy
 host-suffix, perplexity.ai, proxy
+host-suffix, pickleportapi.com, proxy
 host-suffix, pingcode.ai, proxy
 host-suffix, poixe.com, proxy
 host-suffix, poloapi.com, proxy
@@ -512,10 +526,14 @@ host-suffix, satuoapi.online, proxy
 host-suffix, savebill.store, proxy
 host-suffix, seede.ai, proxy
 host-suffix, selart.cc, proxy
+host-suffix, sendapi.top, proxy
 host-suffix, serainetwork.com, proxy
 host-suffix, sevnx.com, proxy
+host-suffix, sglbl.cn, proxy
 host-suffix, sharellm.net, proxy
 host-suffix, shengsuanyun.com, proxy
+host-suffix, shenqivip.com, proxy
+host-suffix, shineo.app, proxy
 host-suffix, shiyunapi.com, proxy
 host-suffix, shufulei.net, proxy
 host-suffix, shushutoken.com, proxy
@@ -552,6 +570,7 @@ host-suffix, sylu.cc, proxy
 host-suffix, t8api.com, proxy
 host-suffix, tailwindcss.com, proxy
 host-suffix, tangguo.xin, proxy
+host-suffix, tasksetly.com, proxy
 host-suffix, taufran.com, proxy
 host-suffix, tbtk.asia, proxy
 host-suffix, teaai.cc, proxy
@@ -573,12 +592,14 @@ host-suffix, token2u.ai, proxy
 host-suffix, token8341.com, proxy
 host-suffix, tokenbay.com, proxy
 host-suffix, tokendos.com, proxy
+host-suffix, tokenduo.cn, proxy
 host-suffix, tokeness.ai, proxy
 host-suffix, tokeness.io, proxy
 host-suffix, tokeneum.ai, proxy
 host-suffix, tokengame.net, proxy
 host-suffix, tokengood.net, proxy
 host-suffix, tokenmetro.com, proxy
+host-suffix, tokenpilot.site, proxy
 host-suffix, tokenplayer.cn, proxy
 host-suffix, tokenrhythm.studio, proxy
 host-suffix, tokenriver.cn, proxy
@@ -600,6 +621,7 @@ host-suffix, ultrarouter.org, proxy
 host-suffix, umami.is, proxy
 host-suffix, uniprep.world, proxy
 host-suffix, unity2.ai, proxy
+host-suffix, unodetech.xyz, proxy
 host-suffix, uocode.com, proxy
 host-suffix, uselunora.com, proxy
 host-suffix, uu6.top, proxy
@@ -610,8 +632,10 @@ host-suffix, vectorengine.ai, proxy
 host-suffix, velamost.com, proxy
 host-suffix, veridrop.app, proxy
 host-suffix, vibecodingapi.ai, proxy
+host-suffix, voidstrap.online, proxy
 host-suffix, volcengine.com, proxy
 host-suffix, voltapi.ai, proxy
+host-suffix, vooqi.xyz, proxy
 host-suffix, vsllm.cc, proxy
 host-suffix, vsllm.com, proxy
 host-suffix, vsoui.com, proxy
@@ -629,6 +653,7 @@ host-suffix, wellapi.ai, proxy
 host-suffix, whatai.cc, proxy
 host-suffix, windsky.cc, proxy
 host-suffix, wisech.com, proxy
+host-suffix, wishtoapp.com, proxy
 host-suffix, wjapi.vip, proxy
 host-suffix, wkapi.pro, proxy
 host-suffix, wlai.vip, proxy
@@ -647,6 +672,7 @@ host-suffix, xfyun.cn, proxy
 host-suffix, xiaoxuapi.com, proxy
 host-suffix, xingqiaoapi.cn, proxy
 host-suffix, xingya.site, proxy
+host-suffix, xingyi888.com, proxy
 host-suffix, xinjianya.top, proxy
 host-suffix, xjai.cc, proxy
 host-suffix, xtokenmirror.com, proxy
@@ -655,6 +681,7 @@ host-suffix, xyai2.top, proxy
 host-suffix, xycai.us, proxy
 host-suffix, yangwj.me, proxy
 host-suffix, yes.vg, proxy
+host-suffix, yibuapi.com, proxy
 host-suffix, yiluapi.top, proxy
 host-suffix, yituohub.si, proxy
 host-suffix, ykh.ai, proxy
@@ -669,6 +696,7 @@ host-suffix, yunwu.ai, proxy
 host-suffix, yunzhouapi.com, proxy
 host-suffix, yunzhuhub.com, proxy
 host-suffix, yusr.ai, proxy
+host-suffix, yuveai.com, proxy
 host-suffix, yzzt.top, proxy
 host-suffix, z0000api.site, proxy
 host-suffix, zaotu.vip, proxy
@@ -701,6 +729,7 @@ ip-cidr, 103.224.182.208/32, proxy, no-resolve
 ip-cidr, 103.86.47.52/32, proxy, no-resolve
 ip-cidr, 104.192.225.194/32, proxy, no-resolve
 ip-cidr, 104.194.8.233/32, proxy, no-resolve
+ip-cidr, 104.224.168.198/32, proxy, no-resolve
 ip-cidr, 104.224.169.90/32, proxy, no-resolve
 ip-cidr, 104.233.144.146/32, proxy, no-resolve
 ip-cidr, 106.75.189.92/32, proxy, no-resolve
@@ -720,6 +749,7 @@ ip-cidr, 136.175.177.53/32, proxy, no-resolve
 ip-cidr, 139.177.246.232/32, proxy, no-resolve
 ip-cidr, 14.215.189.29/32, proxy, no-resolve
 ip-cidr, 140.235.98.141/32, proxy, no-resolve
+ip-cidr, 142.252.100.96/32, proxy, no-resolve
 ip-cidr, 144.34.146.54/32, proxy, no-resolve
 ip-cidr, 144.34.148.245/32, proxy, no-resolve
 ip-cidr, 144.34.153.251/32, proxy, no-resolve
@@ -738,6 +768,7 @@ ip-cidr, 154.37.152.139/32, proxy, no-resolve
 ip-cidr, 154.37.220.23/32, proxy, no-resolve
 ip-cidr, 154.44.1.204/32, proxy, no-resolve
 ip-cidr, 154.44.12.173/32, proxy, no-resolve
+ip-cidr, 154.51.41.170/32, proxy, no-resolve
 ip-cidr, 154.7.176.34/32, proxy, no-resolve
 ip-cidr, 154.84.56.132/32, proxy, no-resolve
 ip-cidr, 154.94.237.15/32, proxy, no-resolve
@@ -759,9 +790,11 @@ ip-cidr, 185.192.97.72/32, proxy, no-resolve
 ip-cidr, 185.197.250.15/32, proxy, no-resolve
 ip-cidr, 185.209.228.95/32, proxy, no-resolve
 ip-cidr, 185.245.182.239/32, proxy, no-resolve
+ip-cidr, 186.244.214.176/32, proxy, no-resolve
 ip-cidr, 186.244.214.88/32, proxy, no-resolve
 ip-cidr, 191.223.43.164/32, proxy, no-resolve
 ip-cidr, 192.220.27.43/32, proxy, no-resolve
+ip-cidr, 192.238.186.44/32, proxy, no-resolve
 ip-cidr, 192.243.114.181/32, proxy, no-resolve
 ip-cidr, 194.147.100.81/32, proxy, no-resolve
 ip-cidr, 194.163.164.104/32, proxy, no-resolve
@@ -771,6 +804,7 @@ ip-cidr, 199.102.219.38/32, proxy, no-resolve
 ip-cidr, 199.180.118.5/32, proxy, no-resolve
 ip-cidr, 206.187.222.113/32, proxy, no-resolve
 ip-cidr, 206.237.11.108/32, proxy, no-resolve
+ip-cidr, 207.32.219.217/32, proxy, no-resolve
 ip-cidr, 209.248.57.134/32, proxy, no-resolve
 ip-cidr, 211.91.65.227/32, proxy, no-resolve
 ip-cidr, 211.93.211.158/32, proxy, no-resolve
@@ -807,6 +841,7 @@ ip-cidr, 45.205.20.4/32, proxy, no-resolve
 ip-cidr, 45.207.196.141/32, proxy, no-resolve
 ip-cidr, 45.207.207.187/32, proxy, no-resolve
 ip-cidr, 45.59.186.65/32, proxy, no-resolve
+ip-cidr, 45.78.79.247/32, proxy, no-resolve
 ip-cidr, 45.88.223.207/32, proxy, no-resolve
 ip-cidr, 64.83.2.177/32, proxy, no-resolve
 ip-cidr, 64.83.27.22/32, proxy, no-resolve
